@@ -1,0 +1,37 @@
+{
+  "name": "OSRS Slayer Helper",
+  "short_name": "Slayer Helper",
+  "description": "Offline-friendly OSRS Slayer task planner, catalog, loadout sheet, and location atlas.",
+  "lang": "en-US",
+  "dir": "ltr",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#15170f",
+  "theme_color": "#15170f",
+  "categories": ["games", "utilities", "productivity"],
+  "icons": [
+    {
+      "src": "assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Open Task Catalog",
+      "short_name": "Tasks",
+      "url": "./index.html",
+      "description": "Open the Slayer task catalog."
+    },
+    {
+      "name": "Open Location Atlas",
+      "short_name": "Atlas",
+      "url": "./index.html",
+      "description": "Open the Slayer location atlas."
+    }
+  ],
+  "prefer_related_applications": false
+}

@@ -1,0 +1,253 @@
+{
+  "aberrant-spectres": [
+    "Aberrant_spectre.png"
+  ],
+  "abyssal-demons": [
+    "Abyssal_demon.png"
+  ],
+  "adamant-dragons": [
+    "Adamant_dragon.png"
+  ],
+  "ankou": [
+    "Ankou.png"
+  ],
+  "banshees": [
+    "Banshee.png"
+  ],
+  "basilisks": [
+    "Basilisk.png"
+  ],
+  "black-demons": [
+    "Black_demon.png"
+  ],
+  "black-dragons": [
+    "Black_dragon.png"
+  ],
+  "bloodvelds": [
+    "Bloodveld.png"
+  ],
+  "blue-dragons": [
+    "Blue_dragon.png"
+  ],
+  "cave-horrors": [
+    "Cave_horror.png"
+  ],
+  "cave-kraken": [
+    "Cave_kraken.png"
+  ],
+  "dagannoth": [
+    "Dagannoth.png"
+  ],
+  "dark-beasts": [
+    "Dark_beast.png"
+  ],
+  "drakes": [
+    "Drake.png"
+  ],
+  "dust-devils": [
+    "Dust_devil.png"
+  ],
+  "elves": [
+    "Elf.png"
+  ],
+  "fossil-island-wyverns": [
+    "Ancient_wyvern.png",
+    "Fossil_Island_Wyvern.png"
+  ],
+  "gargoyles": [
+    "Gargoyle.png"
+  ],
+  "greater-demons": [
+    "Greater_demon.png"
+  ],
+  "hellhounds": [
+    "Hellhound.png"
+  ],
+  "hydras": [
+    "Hydra.png"
+  ],
+  "kalphites": [
+    "Kalphite_Soldier.png",
+    "Kalphite.png"
+  ],
+  "kurask": [
+    "Kurask.png"
+  ],
+  "lizardmen": [
+    "Lizardman.png"
+  ],
+  "mithril-dragons": [
+    "Mithril_dragon.png"
+  ],
+  "nechryael": [
+    "Nechryael.png"
+  ],
+  "red-dragons": [
+    "Red_dragon.png"
+  ],
+  "rune-dragons": [
+    "Rune_dragon.png"
+  ],
+  "skeletal-wyverns": [
+    "Skeletal_Wyvern.png"
+  ],
+  "smoke-devils": [
+    "Smoke_devil.png"
+  ],
+  "spiritual-creatures": [
+    "Spiritual_mage.png",
+    "Spiritual_warrior.png",
+    "Spiritual_ranger.png"
+  ],
+  "suqahs": [
+    "Suqah.png"
+  ],
+  "trolls": [
+    "Mountain_troll.png",
+    "Ice_troll.png"
+  ],
+  "turoth": [
+    "Turoth.png"
+  ],
+  "vampyres": [
+    "Vyrewatch_Sentinel.png",
+    "Vampyre_Juvinate.png"
+  ],
+  "wyrms": [
+    "Wyrm.png"
+  ],
+  "araxytes": [
+    "Araxyte.png"
+  ],
+  "aviansies": [
+    "Aviansie.png"
+  ],
+  "fire-giants": [
+    "Fire_giant.png"
+  ],
+  "green-dragons": [
+    "Green_dragon.png"
+  ],
+  "gryphons": [
+    "Gryphon.png"
+  ],
+  "hill-giants": [
+    "Hill_Giant.png"
+  ],
+  "ice-giants": [
+    "Ice_giant.png"
+  ],
+  "lesser-nagua": [
+    "Lesser_Nagua.png"
+  ],
+  "moss-giants": [
+    "Moss_giant.png"
+  ],
+  "rats": [
+    "Giant_rat.png",
+    "Rat.png"
+  ],
+  "revenants": [
+    "Revenant_knight.png",
+    "Revenant.png"
+  ],
+  "skeletons": [
+    "Skeleton.png"
+  ],
+  "spiders": [
+    "Giant_spider.png",
+    "Spider.png"
+  ],
+  "tzhaar": [
+    "TzHaar-Ket.png"
+  ],
+  "barrows-brothers": [
+    "Dharok_the_Wretched.png",
+    "Ahrim_the_Blighted.png",
+    "Barrows_brothers.png"
+  ],
+  "callisto-artio": [
+    "Callisto.png",
+    "Artio.png"
+  ],
+  "chaos-elemental": [
+    "Chaos_Elemental.png"
+  ],
+  "chaos-fanatic": [
+    "Chaos_Fanatic.png"
+  ],
+  "commander-zilyana": [
+    "Commander_Zilyana.png"
+  ],
+  "crazy-archaeologist": [
+    "Crazy_archaeologist.png",
+    "Deranged_archaeologist.png"
+  ],
+  "dagannoth-kings": [
+    "Dagannoth_Rex.png",
+    "Dagannoth_Prime.png",
+    "Dagannoth_Supreme.png"
+  ],
+  "general-graardor": [
+    "General_Graardor.png"
+  ],
+  "grotesque-guardians": [
+    "Dusk.png",
+    "Dawn.png",
+    "Grotesque_Guardians.png"
+  ],
+  "kril-tsutsaroth": [
+    "K'ril_Tsutsaroth.png"
+  ],
+  "kreearra": [
+    "Kree'arra.png"
+  ],
+  "king-black-dragon": [
+    "King_Black_Dragon.png"
+  ],
+  "kraken-boss": [
+    "Kraken.png"
+  ],
+  "leviathan": [
+    "The_Leviathan.png"
+  ],
+  "phantom-muspah": [
+    "Phantom_Muspah.png"
+  ],
+  "shellbane-gryphon": [
+    "Shellbane_gryphon.png"
+  ],
+  "thermonuclear-smoke-devil": [
+    "Thermonuclear_smoke_devil.png"
+  ],
+  "venenatis-spindel": [
+    "Venenatis.png",
+    "Spindel.png"
+  ],
+  "vetion-calvarion": [
+    "Vet'ion.png",
+    "Calvar'ion.png"
+  ],
+  "vorkath": [
+    "Vorkath.png"
+  ],
+  "whisperer": [
+    "The_Whisperer.png"
+  ],
+  "zulrah": [
+    "Zulrah.png"
+  ],
+  "scurrius": [
+    "Scurrius.png"
+  ],
+  "tztok-jad": [
+    "TzTok-Jad.png"
+  ],
+  "tzkal-zuk": [
+    "TzKal-Zuk.png"
+  ],
+  "royal-titans": [
+    "Eldric_the_Ice_King.png",
+    "Branda_the_Fire_Queen.png"
+  ]
+}

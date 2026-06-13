@@ -1,0 +1,968 @@
+[
+  {
+    "id": "kourend",
+    "name": "Kourend & Kebos",
+    "summary": "Dense Slayer routes: catacombs, Karuulm, Forthos, shamans, and the big Hydra money track.",
+    "regions": [
+      {
+        "x": 80,
+        "y": 80,
+        "w": 360,
+        "h": 210,
+        "label": "Kourend"
+      },
+      {
+        "x": 560,
+        "y": 70,
+        "w": 320,
+        "h": 250,
+        "label": "Kebos"
+      },
+      {
+        "x": 370,
+        "y": 360,
+        "w": 240,
+        "h": 160,
+        "label": "Karamjan sea"
+      }
+    ],
+    "routes": [
+      [
+        "catacombs",
+        "chasm-of-fire"
+      ],
+      [
+        "catacombs",
+        "lizardman-canyon"
+      ],
+      [
+        "karuulm",
+        "hydra-lair"
+      ],
+      [
+        "forthos",
+        "sarachnis-den"
+      ]
+    ],
+    "hotspots": [
+      {
+        "id": "catacombs",
+        "name": "Catacombs",
+        "x": 230,
+        "y": 165,
+        "type": "Dungeon",
+        "summary": "Multi-combat Slayer dungeon with demons, dagannoth, bloodvelds, nechryael, dust devils, and Skotizo access.",
+        "route": "Use Kourend teleports or Xeric routes; bonecrusher and prayer sustain are excellent here.",
+        "requirements": "Dark totem pieces for Skotizo.",
+        "tasks": [
+          "bloodvelds",
+          "dagannoth",
+          "dust-devils",
+          "nechryael",
+          "skotizo",
+          "banshees",
+          "hellhounds",
+          "fire-giants",
+          "hill-giants",
+          "moss-giants",
+          "skeletons",
+          "spiders"
+        ]
+      },
+      {
+        "id": "chasm-of-fire",
+        "name": "Chasm of Fire",
+        "x": 150,
+        "y": 260,
+        "type": "Dungeon",
+        "summary": "Compact demon dungeon for black demons, greater demons, lesser demons, and abyssal demons by route.",
+        "route": "Fast fairy ring and Kourend access make it a low-friction demon stop.",
+        "requirements": "Demonbane weapons help.",
+        "tasks": [
+          "black-demons",
+          "greater-demons",
+          "abyssal-demons"
+        ]
+      },
+      {
+        "id": "lizardman-canyon",
+        "name": "Lizardman Canyon",
+        "x": 335,
+        "y": 245,
+        "type": "Canyon",
+        "summary": "Shaman and lizardman task area with cannon routes and dragon warhammer chasing.",
+        "route": "Bring Shayzien armour for shamans and plan prayer restoration.",
+        "requirements": "Lizardman task unlock.",
+        "tasks": [
+          "lizardmen"
+        ]
+      },
+      {
+        "id": "forthos",
+        "name": "Forthos",
+        "x": 430,
+        "y": 135,
+        "type": "Dungeon",
+        "summary": "Forthos Dungeon has red dragons, brutal variants, and Sarachnis.",
+        "route": "Slash entry or Aranea boots route for Sarachnis access.",
+        "requirements": "Great Kourend access.",
+        "tasks": [
+          "red-dragons",
+          "sarachnis"
+        ]
+      },
+      {
+        "id": "karuulm",
+        "name": "Karuulm",
+        "x": 700,
+        "y": 165,
+        "type": "Slayer",
+        "summary": "Karuulm dungeon houses wyrms, drakes, hydras, and Alchemical Hydra.",
+        "route": "Bring stone/brimstone/granite boots unless diary covers it.",
+        "requirements": "Karuulm boots requirement.",
+        "tasks": [
+          "wyrms",
+          "drakes",
+          "hydras",
+          "alchemical-hydra"
+        ]
+      },
+      {
+        "id": "hydra-lair",
+        "name": "Hydra Lair",
+        "x": 775,
+        "y": 250,
+        "type": "Boss",
+        "summary": "Konar-only Hydra boss route with high GP and strong phase movement.",
+        "route": "Start with ranged and learn vent color rotation.",
+        "requirements": "95 Slayer and Konar assignment.",
+        "tasks": [
+          "alchemical-hydra"
+        ]
+      },
+      {
+        "id": "sarachnis-den",
+        "name": "Sarachnis Den",
+        "x": 510,
+        "y": 210,
+        "type": "Boss",
+        "summary": "Accessible midgame spider boss inside Forthos.",
+        "route": "Crush weapon, prayer, and minion control make it smooth.",
+        "requirements": "Slash weapon or alternate access.",
+        "tasks": [
+          "sarachnis"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "morytania",
+    "name": "Morytania & Slayer Tower",
+    "summary": "Classic Slayer spine: Slayer Tower, Barrows, araxytes, vampyres, and gargoyle bossing.",
+    "regions": [
+      {
+        "x": 90,
+        "y": 80,
+        "w": 330,
+        "h": 230,
+        "label": "Morytania"
+      },
+      {
+        "x": 560,
+        "y": 90,
+        "w": 300,
+        "h": 230,
+        "label": "Haunted coast"
+      },
+      {
+        "x": 300,
+        "y": 360,
+        "w": 300,
+        "h": 150,
+        "label": "Swamp"
+      }
+    ],
+    "routes": [
+      [
+        "slayer-tower",
+        "grotesque-roof"
+      ],
+      [
+        "barrows",
+        "vampyre-city"
+      ],
+      [
+        "araxxor-cave",
+        "slayer-tower"
+      ]
+    ],
+    "hotspots": [
+      {
+        "id": "slayer-tower",
+        "name": "Slayer Tower",
+        "x": 215,
+        "y": 155,
+        "type": "Tower",
+        "summary": "Crawling hands through abyssal demons, gargoyles, nechryael, spectres, and bloodvelds.",
+        "route": "Slayer ring or Canifis routes keep it quick.",
+        "requirements": "Task gear varies by floor.",
+        "tasks": [
+          "aberrant-spectres",
+          "abyssal-demons",
+          "bloodvelds",
+          "gargoyles",
+          "nechryael",
+          "banshees"
+        ]
+      },
+      {
+        "id": "grotesque-roof",
+        "name": "Tower Roof",
+        "x": 310,
+        "y": 120,
+        "type": "Boss",
+        "summary": "Grotesque Guardians live above the tower after brittle key unlock.",
+        "route": "Bring melee and ranged swaps plus hammer/smasher.",
+        "requirements": "75 Slayer and brittle key.",
+        "tasks": [
+          "grotesque-guardians"
+        ]
+      },
+      {
+        "id": "barrows",
+        "name": "Barrows",
+        "x": 355,
+        "y": 420,
+        "type": "Boss",
+        "summary": "Barrows brothers are a Boss Slayer assignment and a compact money loop.",
+        "route": "Spade, prayer, and magic carry most runs.",
+        "requirements": "Priest in Peril.",
+        "tasks": [
+          "barrows-brothers",
+          "skeletons"
+        ]
+      },
+      {
+        "id": "araxxor-cave",
+        "name": "Araxxor Cave",
+        "x": 670,
+        "y": 180,
+        "type": "Boss",
+        "summary": "Morytania Spider Cave route for araxytes and Araxxor.",
+        "route": "Anti-venom and phase discipline matter.",
+        "requirements": "92 Slayer and Priest in Peril.",
+        "tasks": [
+          "araxxor",
+          "araxytes",
+          "spiders"
+        ]
+      },
+      {
+        "id": "vampyre-city",
+        "name": "Darkmeyer",
+        "x": 475,
+        "y": 390,
+        "type": "City",
+        "summary": "Vyrewatch Sentinel and vampyre routes for AFK GP and blood shards.",
+        "route": "Blisterwood or flail weapons are the important check.",
+        "requirements": "Morytania questline unlocks.",
+        "tasks": [
+          "vampyres"
+        ]
+      },
+      {
+        "id": "abyssal-nexus",
+        "name": "Abyssal Nexus",
+        "x": 775,
+        "y": 285,
+        "type": "Boss",
+        "summary": "Abyssal Sire arena for abyssal demon or boss tasks.",
+        "route": "Demonbane, vents, and poison cleanup define the run.",
+        "requirements": "85 Slayer plus abyss access.",
+        "tasks": [
+          "abyssal-sire",
+          "abyssal-demons"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wilderness",
+    "name": "Wilderness",
+    "summary": "High-risk Slayer and bossing: Krystilia routes, revenants, KBD access, and Voidwaker bosses.",
+    "regions": [
+      {
+        "x": 90,
+        "y": 65,
+        "w": 780,
+        "h": 420,
+        "label": "Wilderness"
+      },
+      {
+        "x": 125,
+        "y": 500,
+        "w": 250,
+        "h": 75,
+        "label": "Edgeville line"
+      }
+    ],
+    "routes": [
+      [
+        "edgeville",
+        "revenant-caves"
+      ],
+      [
+        "revenant-caves",
+        "vetion-rest"
+      ],
+      [
+        "vetion-rest",
+        "callisto-den"
+      ],
+      [
+        "callisto-den",
+        "venenatis-chasm"
+      ],
+      [
+        "lava-maze",
+        "kbd-route"
+      ]
+    ],
+    "hotspots": [
+      {
+        "id": "edgeville",
+        "name": "Edgeville",
+        "x": 235,
+        "y": 535,
+        "type": "Hub",
+        "summary": "Banking hub for Krystilia, KBD lever, and low Wilderness starts.",
+        "route": "Keep risk minimal and pre-set quick prayers.",
+        "requirements": "None.",
+        "tasks": [
+          "ankou",
+          "trolls",
+          "hill-giants",
+          "rats",
+          "skeletons",
+          "obor"
+        ]
+      },
+      {
+        "id": "revenant-caves",
+        "name": "Revenant Caves",
+        "x": 395,
+        "y": 365,
+        "type": "Dungeon",
+        "summary": "Revenant task and maledictus route with high PK pressure.",
+        "route": "Bracelet of ethereum and escape plan are mandatory-feeling.",
+        "requirements": "Wilderness risk.",
+        "tasks": [
+          "revenants"
+        ]
+      },
+      {
+        "id": "kbd-route",
+        "name": "KBD Route",
+        "x": 675,
+        "y": 220,
+        "type": "Boss",
+        "summary": "King Black Dragon lair is reached through Wilderness but fought outside it.",
+        "route": "Bring antifire and minimize entry risk.",
+        "requirements": "Dragon Slayer I for assignment.",
+        "tasks": [
+          "king-black-dragon",
+          "black-dragons"
+        ]
+      },
+      {
+        "id": "lava-maze",
+        "name": "Lava Maze",
+        "x": 710,
+        "y": 145,
+        "type": "Danger",
+        "summary": "Chaos Fanatic, black dragons, and high Wilderness travel.",
+        "route": "Teleport restrictions and PK risk are the main mechanic.",
+        "requirements": "Wilderness risk.",
+        "tasks": [
+          "chaos-fanatic",
+          "black-dragons",
+          "green-dragons",
+          "hellhounds",
+          "ice-giants",
+          "moss-giants",
+          "skeletons",
+          "spiders"
+        ]
+      },
+      {
+        "id": "scorpion-pit",
+        "name": "Scorpion Pit",
+        "x": 625,
+        "y": 335,
+        "type": "Boss",
+        "summary": "Scorpia's freeze-focused Wilderness boss arena.",
+        "route": "Magic freezes, antipoison, and fast exits.",
+        "requirements": "Wilderness risk.",
+        "tasks": [
+          "scorpia"
+        ]
+      },
+      {
+        "id": "callisto-den",
+        "name": "Callisto Den",
+        "x": 245,
+        "y": 175,
+        "type": "Boss",
+        "summary": "Callisto and Artio bear boss routes.",
+        "route": "Crush/ranged methods with freeze and escape planning.",
+        "requirements": "Wilderness risk.",
+        "tasks": [
+          "callisto-artio"
+        ]
+      },
+      {
+        "id": "venenatis-chasm",
+        "name": "Spider Chasms",
+        "x": 470,
+        "y": 160,
+        "type": "Boss",
+        "summary": "Venenatis and Spindel routes for spider tasks or boss slayer.",
+        "route": "Crush setup, web movement, anti-PK discipline.",
+        "requirements": "Wilderness risk.",
+        "tasks": [
+          "venenatis-spindel"
+        ]
+      },
+      {
+        "id": "vetion-rest",
+        "name": "Vet'ion Rest",
+        "x": 345,
+        "y": 250,
+        "type": "Boss",
+        "summary": "Vet'ion and Calvar'ion skeleton boss routes.",
+        "route": "Crush, salve, and lightning movement.",
+        "requirements": "Wilderness risk.",
+        "tasks": [
+          "vetion-calvarion"
+        ]
+      },
+      {
+        "id": "chaos-ele",
+        "name": "Chaos Elemental",
+        "x": 185,
+        "y": 280,
+        "type": "Boss",
+        "summary": "Rogues' Castle side boss with inventory-disrupting attacks.",
+        "route": "Fill inventory intentionally and watch escape tiles.",
+        "requirements": "Wilderness risk.",
+        "tasks": [
+          "chaos-elemental"
+        ]
+      },
+      {
+        "id": "crazy-arch",
+        "name": "Crazy Arch",
+        "x": 575,
+        "y": 255,
+        "type": "Boss",
+        "summary": "Crazy Archaeologist by Dareeyak ruins.",
+        "route": "Dodge book specials and watch for PKers.",
+        "requirements": "Wilderness risk.",
+        "tasks": [
+          "crazy-archaeologist"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "godwars",
+    "name": "God Wars & The North",
+    "summary": "God Wars bosses, DKs, Kraken, and the cold northern routes that show up constantly in boss planning.",
+    "regions": [
+      {
+        "x": 105,
+        "y": 90,
+        "w": 330,
+        "h": 250,
+        "label": "Trollheim"
+      },
+      {
+        "x": 525,
+        "y": 80,
+        "w": 330,
+        "h": 250,
+        "label": "Fremennik sea"
+      },
+      {
+        "x": 250,
+        "y": 390,
+        "w": 390,
+        "h": 130,
+        "label": "Piscatoris"
+      }
+    ],
+    "routes": [
+      [
+        "god-wars",
+        "nex-door"
+      ],
+      [
+        "waterbirth",
+        "dagannoth-kings"
+      ],
+      [
+        "kraken-cove",
+        "fremennik-dungeon"
+      ]
+    ],
+    "hotspots": [
+      {
+        "id": "god-wars",
+        "name": "God Wars Dungeon",
+        "x": 265,
+        "y": 200,
+        "type": "Boss",
+        "summary": "Home to Graardor, Kree'arra, Zilyana, K'ril, spiritual creatures, and Nex access.",
+        "route": "Bring god protection items and the room-specific stat/gear requirement.",
+        "requirements": "Death Plateau and faction requirements.",
+        "tasks": [
+          "general-graardor",
+          "kreearra",
+          "commander-zilyana",
+          "kril-tsutsaroth",
+          "spiritual-creatures",
+          "aviansies"
+        ]
+      },
+      {
+        "id": "nex-door",
+        "name": "Frozen Door",
+        "x": 355,
+        "y": 130,
+        "type": "Boss",
+        "summary": "Nex is not assignable as Boss Slayer, but GWD routing matters for accounts that boss there.",
+        "route": "Frozen Door completion and team planning.",
+        "requirements": "The Frozen Door.",
+        "tasks": [
+          "spiritual-creatures"
+        ]
+      },
+      {
+        "id": "waterbirth",
+        "name": "Waterbirth",
+        "x": 665,
+        "y": 180,
+        "type": "Dungeon",
+        "summary": "Dagannoth task and DK boss routes.",
+        "route": "Pet rock/thrownaxe route or partner; tribrid if killing all kings.",
+        "requirements": "Waterbirth access.",
+        "tasks": [
+          "dagannoth",
+          "dagannoth-kings"
+        ]
+      },
+      {
+        "id": "dagannoth-kings",
+        "name": "DK Lair",
+        "x": 760,
+        "y": 250,
+        "type": "Boss",
+        "summary": "Prime, Rex, and Supreme sit deep in Waterbirth.",
+        "route": "Prayer by king and tribrid swaps are the whole game.",
+        "requirements": "Waterbirth route solved.",
+        "tasks": [
+          "dagannoth-kings"
+        ]
+      },
+      {
+        "id": "lighthouse",
+        "name": "Lighthouse",
+        "x": 570,
+        "y": 300,
+        "type": "Task",
+        "summary": "Fast cannon dagannoth task spot.",
+        "route": "Cannon and prayer gear make this a classic XP task.",
+        "requirements": "Horror from the Deep route helpful.",
+        "tasks": [
+          "dagannoth"
+        ]
+      },
+      {
+        "id": "fremennik-dungeon",
+        "name": "Fremennik Dungeon",
+        "x": 475,
+        "y": 450,
+        "type": "Slayer",
+        "summary": "Basilisks, kurasks, turoths, cockatrices, pyrefiends, and more.",
+        "route": "Bring the required shield or leaf-bladed weapon for restricted mobs.",
+        "requirements": "Task-specific gear checks.",
+        "tasks": [
+          "basilisks",
+          "kurask",
+          "turoth"
+        ]
+      },
+      {
+        "id": "kraken-cove",
+        "name": "Kraken Cove",
+        "x": 355,
+        "y": 450,
+        "type": "Boss",
+        "summary": "Cave kraken and Kraken boss route.",
+        "route": "Magic setup with trident; very relaxed bossing.",
+        "requirements": "87 Slayer.",
+        "tasks": [
+          "cave-kraken",
+          "kraken-boss"
+        ]
+      },
+      {
+        "id": "lunar-isle",
+        "name": "Lunar Isle",
+        "x": 650,
+        "y": 420,
+        "type": "Task",
+        "summary": "Suqah route for Lunar diplomacy accounts.",
+        "route": "Bring melee or ranged gear and lunar teleports.",
+        "requirements": "Lunar Diplomacy access.",
+        "tasks": [
+          "suqahs"
+        ]
+      },
+      {
+        "id": "ghorrock",
+        "name": "Ghorrock",
+        "x": 205,
+        "y": 425,
+        "type": "Boss",
+        "summary": "Phantom Muspah route after Secrets of the North.",
+        "route": "Ranged and magic swaps plus freeze handling.",
+        "requirements": "Secrets of the North.",
+        "tasks": [
+          "phantom-muspah"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bossroutes",
+    "name": "Boss Route Board",
+    "summary": "A compact view of modern high-value Slayer boss destinations, especially quest-locked routes.",
+    "regions": [
+      {
+        "x": 85,
+        "y": 80,
+        "w": 265,
+        "h": 250,
+        "label": "Dragons"
+      },
+      {
+        "x": 395,
+        "y": 80,
+        "w": 250,
+        "h": 250,
+        "label": "Desert / DT2"
+      },
+      {
+        "x": 690,
+        "y": 80,
+        "w": 220,
+        "h": 250,
+        "label": "Poison / swamp"
+      },
+      {
+        "x": 185,
+        "y": 390,
+        "w": 560,
+        "h": 120,
+        "label": "Special task bosses"
+      }
+    ],
+    "routes": [
+      [
+        "ungael",
+        "vorkath"
+      ],
+      [
+        "dt2-hub",
+        "vardorvis"
+      ],
+      [
+        "dt2-hub",
+        "leviathan"
+      ],
+      [
+        "dt2-hub",
+        "whisperer"
+      ],
+      [
+        "dt2-hub",
+        "duke"
+      ],
+      [
+        "poison-waste",
+        "zulrah"
+      ]
+    ],
+    "hotspots": [
+      {
+        "id": "ungael",
+        "name": "Ungael",
+        "x": 185,
+        "y": 155,
+        "type": "Dragon",
+        "summary": "Vorkath route after Dragon Slayer II.",
+        "route": "Dragonfire protection, crumble undead, and poison handling.",
+        "requirements": "Dragon Slayer II.",
+        "tasks": [
+          "vorkath",
+          "blue-dragons"
+        ]
+      },
+      {
+        "id": "lithkren",
+        "name": "Lithkren Vault",
+        "x": 110,
+        "y": 245,
+        "type": "Dragon",
+        "summary": "Adamant and rune dragon vault route after Dragon Slayer II.",
+        "route": "Dragonfire protection, high defence, and bank planning matter.",
+        "requirements": "Dragon Slayer II.",
+        "tasks": [
+          "adamant-dragons",
+          "rune-dragons"
+        ]
+      },
+      {
+        "id": "ancient-cavern",
+        "name": "Ancient Cavern",
+        "x": 205,
+        "y": 305,
+        "type": "Dragon",
+        "summary": "Mithril dragon route through the whirlpool cavern.",
+        "route": "Bring antifire, stab or ranged gear, and barbarian access.",
+        "requirements": "Barbarian Training.",
+        "tasks": [
+          "mithril-dragons"
+        ]
+      },
+      {
+        "id": "ice-dungeon",
+        "name": "Asgarnian Ice Dungeon",
+        "x": 300,
+        "y": 305,
+        "type": "Wyvern",
+        "summary": "Skeletal wyverns and ice giant routes.",
+        "route": "Elemental shield or better for wyverns; cannon spots vary by task.",
+        "requirements": "Wyvern protection gear.",
+        "tasks": [
+          "skeletal-wyverns",
+          "ice-giants"
+        ]
+      },
+      {
+        "id": "vorkath",
+        "name": "Vorkath Arena",
+        "x": 270,
+        "y": 240,
+        "type": "Boss",
+        "summary": "High-value blue dragon and boss-slayer target.",
+        "route": "Dragonbane ranged or lance methods are the staples.",
+        "requirements": "18 Slayer for boss assignment.",
+        "tasks": [
+          "vorkath"
+        ]
+      },
+      {
+        "id": "dt2-hub",
+        "name": "DT2 Hub",
+        "x": 510,
+        "y": 170,
+        "type": "Quest",
+        "summary": "Desert Treasure II unlock cluster for four repeatable bosses.",
+        "route": "Pick the boss by goal: Vardorvis speed, Duke rhythm, Leviathan prayer, Whisperer magic.",
+        "requirements": "Desert Treasure II.",
+        "tasks": [
+          "vardorvis",
+          "duke-sucellus",
+          "leviathan",
+          "whisperer"
+        ]
+      },
+      {
+        "id": "vardorvis",
+        "name": "Stranglewood",
+        "x": 445,
+        "y": 255,
+        "type": "Boss",
+        "summary": "Vardorvis slash-melee route.",
+        "route": "Axe dodging and prayer timing matter.",
+        "requirements": "Desert Treasure II.",
+        "tasks": [
+          "vardorvis"
+        ]
+      },
+      {
+        "id": "duke",
+        "name": "Ghorrock Prison",
+        "x": 580,
+        "y": 255,
+        "type": "Boss",
+        "summary": "Duke Sucellus prep-cycle melee route.",
+        "route": "Rhythm and poison mushroom prep define consistency.",
+        "requirements": "Desert Treasure II.",
+        "tasks": [
+          "duke-sucellus"
+        ]
+      },
+      {
+        "id": "leviathan",
+        "name": "The Scar",
+        "x": 475,
+        "y": 105,
+        "type": "Boss",
+        "summary": "The Leviathan ranged/prayer route.",
+        "route": "Stun windows and perfect prayer reduce the fight heavily.",
+        "requirements": "Desert Treasure II.",
+        "tasks": [
+          "leviathan"
+        ]
+      },
+      {
+        "id": "whisperer",
+        "name": "Lassar",
+        "x": 595,
+        "y": 105,
+        "type": "Boss",
+        "summary": "The Whisperer magic route.",
+        "route": "Sanity, shadow realm, and prayer timing.",
+        "requirements": "Desert Treasure II.",
+        "tasks": [
+          "whisperer"
+        ]
+      },
+      {
+        "id": "poison-waste",
+        "name": "Poison Waste",
+        "x": 785,
+        "y": 175,
+        "type": "Boss",
+        "summary": "Zulrah island route after Regicide.",
+        "route": "Rotation learning and antivenom are the key checks.",
+        "requirements": "Regicide.",
+        "tasks": [
+          "zulrah"
+        ]
+      },
+      {
+        "id": "classic-dungeons",
+        "name": "Classic Dungeons",
+        "x": 720,
+        "y": 285,
+        "type": "Task",
+        "summary": "Asgarnia, desert, and island side routes for classic Slayer tasks.",
+        "route": "Use the task note for the exact cave, lair, or boss entrance.",
+        "requirements": "Task-specific unlocks.",
+        "tasks": [
+          "cave-horrors",
+          "kalphites",
+          "kalphite-queen",
+          "giant-mole",
+          "smoke-devils",
+          "thermonuclear-smoke-devil",
+          "cerberus"
+        ]
+      },
+      {
+        "id": "fossil-island",
+        "name": "Fossil Island",
+        "x": 815,
+        "y": 285,
+        "type": "Island",
+        "summary": "Wyvern cave and gryphon route planning.",
+        "route": "Bring task-specific protection and island teleports.",
+        "requirements": "Fossil Island or Great Conch access.",
+        "tasks": [
+          "fossil-island-wyverns",
+          "gryphons",
+          "shellbane-gryphon"
+        ]
+      },
+      {
+        "id": "tirannwn",
+        "name": "Elf Lands",
+        "x": 405,
+        "y": 335,
+        "type": "Quest",
+        "summary": "Lletya, Prifddinas, Iorwerth Dungeon, and Mourner route planning.",
+        "route": "Crystal teleport options make these much smoother.",
+        "requirements": "Regicide through Song of the Elves routes.",
+        "tasks": [
+          "elves",
+          "dark-beasts"
+        ]
+      },
+      {
+        "id": "neypotzli",
+        "name": "Neypotzli",
+        "x": 595,
+        "y": 335,
+        "type": "Dungeon",
+        "summary": "Lesser Nagua and Amoxliatl routes around Varlamore ruins.",
+        "route": "Plan prayer, crush, and spectral mechanics.",
+        "requirements": "Varlamore access.",
+        "tasks": [
+          "lesser-nagua",
+          "amoxliatl"
+        ]
+      },
+      {
+        "id": "varrock-sewers",
+        "name": "Varrock Sewers",
+        "x": 255,
+        "y": 455,
+        "type": "Boss",
+        "summary": "Scurrius, rats, moss giants, and Bryophyta route planning.",
+        "route": "Great early boss practice with small gear asks.",
+        "requirements": "Keys or rat task depending target.",
+        "tasks": [
+          "scurrius",
+          "bryophyta",
+          "rats",
+          "moss-giants",
+          "obor"
+        ]
+      },
+      {
+        "id": "tzhaar",
+        "name": "Mor Ul Rek",
+        "x": 435,
+        "y": 455,
+        "type": "Challenge",
+        "summary": "TzHaar, Fight Cave, and Inferno task routes.",
+        "route": "Prayer timing, wave solving, and long-run supplies.",
+        "requirements": "TzHaar task unlock.",
+        "tasks": [
+          "tzhaar",
+          "tztok-jad",
+          "tzkal-zuk"
+        ]
+      },
+      {
+        "id": "royal-titans-cave",
+        "name": "Royal Titans",
+        "x": 625,
+        "y": 455,
+        "type": "Boss",
+        "summary": "Fire/ice giant task alternative boss route.",
+        "route": "Duo-friendly elemental mechanics.",
+        "requirements": "Ice giant or fire giant task route.",
+        "tasks": [
+          "royal-titans",
+          "fire-giants",
+          "ice-giants"
+        ]
+      }
+    ]
+  }
+]

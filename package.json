@@ -1,0 +1,14 @@
+{
+  "name": "osrs-slayer-helper",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Offline-friendly OSRS Slayer task planner, catalog, loadout sheet, and location atlas.",
+  "scripts": {
+    "check:assets": "node tests/check-static-assets.cjs",
+    "check:data": "node tests/check-slayer-data.cjs",
+    "check:json": "node tests/check-json-snapshots.cjs",
+    "export:data": "node scripts/export-data-json.cjs",
+    "serve": "node scripts/serve.cjs",
+    "test": "node tests/run-all-tests.cjs"
+  }
+}

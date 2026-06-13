@@ -1,0 +1,407 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>OSRS Slayer Helper</title>
+    <meta name="theme-color" content="#15170f">
+    <link rel="manifest" href="manifest.json">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/diagnostics.css">
+    <link rel="stylesheet" href="css/atlas.css">
+    <link rel="stylesheet" href="css/drawer.css">
+    <link rel="stylesheet" href="css/responsive.css">
+  </head>
+  <body>
+    <div class="app-status" id="appStatus" role="status" aria-live="polite">
+      <strong>Loading Slayer Helper</strong>
+      <span id="appStatusMessage">Preparing task data and tools...</span>
+    </div>
+    <div class="app-shell">
+      <aside class="sidebar" aria-label="Slayer profile and navigation">
+        <div class="brand">
+          <div class="brand-mark" aria-hidden="true">
+            <span></span>
+          </div>
+          <div>
+            <h1>Slayer Helper</h1>
+            <p>OSRS task planner</p>
+          </div>
+        </div>
+
+        <section class="profile-panel" aria-labelledby="profileHeading">
+          <div class="section-heading">
+            <h2 id="profileHeading">Profile</h2>
+            <button class="icon-button" id="saveProfileButton" type="button" title="Save profile" aria-label="Save profile"></button>
+          </div>
+
+          <label class="field">
+            <span>Combat</span>
+            <input id="combatLevelInput" type="number" min="3" max="126" inputmode="numeric">
+          </label>
+
+          <label class="field">
+            <span>Slayer</span>
+            <input id="slayerLevelInput" type="number" min="1" max="99" inputmode="numeric">
+          </label>
+
+          <label class="field">
+            <span>Points</span>
+            <input id="pointsInput" type="number" min="0" max="99999" inputmode="numeric">
+          </label>
+
+          <label class="field">
+            <span>Streak</span>
+            <input id="streakInput" type="number" min="0" max="99999" inputmode="numeric">
+          </label>
+
+          <label class="field">
+            <span>Goal</span>
+            <select id="goalSelect">
+              <option value="balanced">Balanced</option>
+              <option value="xp">XP</option>
+              <option value="points">Points</option>
+              <option value="gp">GP</option>
+              <option value="bossing">Bossing</option>
+              <option value="wildy">Wilderness</option>
+            </select>
+          </label>
+
+          <label class="field">
+            <span>Master</span>
+            <select id="masterSelect"></select>
+          </label>
+
+          <div class="account-sync" aria-labelledby="accountSyncHeading">
+            <div class="section-heading">
+              <h2 id="accountSyncHeading">Account Sync</h2>
+              <span class="badge" id="accountSyncBadge">Local</span>
+            </div>
+            <label class="field">
+              <span>RSN</span>
+              <input id="rsnInput" type="text" autocomplete="off" spellcheck="false">
+            </label>
+            <div class="sync-actions">
+              <button class="tool-button primary" id="syncAccountButton" type="button">Sync</button>
+              <button class="tool-button" id="importHiscoresButton" type="button">Import CSV</button>
+              <input id="hiscoresFileInput" type="file" accept=".csv,.txt,text/plain,text/csv" hidden>
+            </div>
+            <p class="sync-status" id="syncStatus">No account synced</p>
+            <div class="account-summary" id="accountSummary"></div>
+          </div>
+        </section>
+
+        <nav class="tab-list" aria-label="App views">
+          <button class="tab-button active" type="button" data-tab="tasks">
+            <span data-icon="search"></span>
+            <span>Tasks</span>
+          </button>
+          <button class="tab-button" type="button" data-tab="planner">
+            <span data-icon="list-check"></span>
+            <span>Planner</span>
+          </button>
+          <button class="tab-button" type="button" data-tab="loadout">
+            <span data-icon="shield"></span>
+            <span>Loadout</span>
+          </button>
+          <button class="tab-button" type="button" data-tab="atlas">
+            <span data-icon="map"></span>
+            <span>Atlas</span>
+          </button>
+        </nav>
+
+        <section class="master-panel" aria-labelledby="masterHeading">
+          <div class="section-heading">
+            <h2 id="masterHeading">Master Pick</h2>
+            <span class="badge" id="masterScoreBadge">Ready</span>
+          </div>
+          <div class="recommendation">
+            <strong id="recommendedMasterName">Nieve / Steve</strong>
+            <span id="recommendedMasterReason">Good unlock coverage</span>
+          </div>
+          <div class="master-meta" id="selectedMasterMeta"></div>
+        </section>
+      </aside>
+
+      <main class="workspace">
+        <header class="topbar">
+          <div class="topbar-title">
+            <span class="eyebrow">Current Assignment</span>
+            <h2 id="currentTaskTitle">No task selected</h2>
+          </div>
+          <div class="topbar-actions">
+            <button class="tool-button" id="exportButton" type="button" title="Export save data">
+              <span data-icon="download"></span>
+              <span>Export</span>
+            </button>
+            <button class="tool-button" id="importButton" type="button" title="Import save data">
+              <span data-icon="upload"></span>
+              <span>Import</span>
+            </button>
+            <button class="icon-button" id="resetButton" type="button" title="Reset local save" aria-label="Reset local save"></button>
+            <input id="importFileInput" type="file" accept="application/json,.json" hidden>
+          </div>
+        </header>
+
+        <section class="task-console" aria-labelledby="currentTaskHeading">
+          <div class="assignment-panel">
+            <div class="section-heading">
+              <h2 id="currentTaskHeading">Assignment</h2>
+              <span class="badge" id="taskStatusBadge">Idle</span>
+            </div>
+            <div class="assignment-grid">
+              <label class="field">
+                <span>Task</span>
+                <select id="currentTaskSelect"></select>
+              </label>
+              <label class="field short-field">
+                <span>Assigned</span>
+                <input id="assignedInput" type="number" min="0" max="999" inputmode="numeric">
+              </label>
+              <label class="field short-field">
+                <span>Killed</span>
+                <input id="killedInput" type="number" min="0" max="999" inputmode="numeric">
+              </label>
+            </div>
+            <div class="progress-shell" aria-label="Task progress">
+              <div class="progress-fill" id="taskProgressFill"></div>
+            </div>
+            <div class="assignment-actions">
+              <button class="tool-button primary" id="addKillButton" type="button">
+                <span data-icon="plus"></span>
+                <span>Add kill</span>
+              </button>
+              <button class="tool-button" id="completeTaskButton" type="button">
+                <span data-icon="check"></span>
+                <span>Complete</span>
+              </button>
+              <button class="icon-button" id="clearTaskButton" type="button" title="Clear assignment" aria-label="Clear assignment"></button>
+            </div>
+          </div>
+
+          <div class="stat-strip" aria-label="Slayer summary">
+            <div class="stat-tile">
+              <span>Remaining</span>
+              <strong id="remainingCount">0</strong>
+            </div>
+            <div class="stat-tile">
+              <span>Progress</span>
+              <strong id="progressPercent">0%</strong>
+            </div>
+            <div class="stat-tile">
+              <span>Block Slots</span>
+              <strong id="blockSlotCount">0 / 6</strong>
+            </div>
+            <div class="stat-tile">
+              <span>Next Bonus</span>
+              <strong id="nextBonusTask">Task 10</strong>
+            </div>
+          </div>
+        </section>
+
+        <section class="tab-panel active" id="tasksPanel">
+          <div class="toolbar">
+            <label class="search-field">
+              <span data-icon="search"></span>
+              <input id="taskSearchInput" type="search" placeholder="Search monsters, items, places">
+            </label>
+            <label class="compact-field">
+              <span>Master</span>
+              <select id="taskMasterFilter"></select>
+            </label>
+            <label class="compact-field">
+              <span>Sort</span>
+              <select id="taskSortSelect">
+                <option value="score">Best match</option>
+                <option value="level">Slayer level</option>
+                <option value="gp">GP</option>
+                <option value="xp">XP</option>
+                <option value="ease">Ease</option>
+              </select>
+            </label>
+            <div class="toggle-row" aria-label="Task filters">
+              <label><input id="bossFilter" type="checkbox"> Boss</label>
+              <label><input id="cannonFilter" type="checkbox"> Cannon</label>
+              <label><input id="barrageFilter" type="checkbox"> Barrage</label>
+              <label><input id="superiorFilter" type="checkbox"> Superior</label>
+            </div>
+          </div>
+          <div class="result-bar">
+            <strong id="taskResultCount">0 tasks</strong>
+            <span id="catalogNote">Boss catalog, atlas routes, local save</span>
+          </div>
+          <div class="task-grid" id="taskGrid"></div>
+        </section>
+
+        <section class="tab-panel" id="plannerPanel">
+          <div class="planner-layout">
+            <div class="planner-main">
+              <div class="section-heading wide-heading">
+                <h2>Block & Skip Planner</h2>
+                <span class="badge" id="plannerMasterBadge">Duradel</span>
+              </div>
+              <div class="planner-list" id="plannerList"></div>
+            </div>
+            <aside class="planner-side" aria-labelledby="blockListHeading">
+              <div class="section-heading">
+                <h2 id="blockListHeading">Block List</h2>
+                <span class="badge" id="blockCostBadge">0 pts</span>
+              </div>
+              <div class="block-stack" id="blockStack"></div>
+              <div class="health-panel" aria-labelledby="catalogHealthHeading">
+                <div class="section-heading">
+                  <h2 id="catalogHealthHeading">Catalog Health</h2>
+                  <span class="badge" id="catalogHealthScore">Ready</span>
+                </div>
+                <p id="validationStatus" class="health-status"></p>
+                <div class="health-grid" id="catalogHealthGrid"></div>
+                <div class="health-list" id="catalogHealthList"></div>
+              </div>
+              <div class="diagnostics-panel" aria-labelledby="diagnosticsHeading">
+                <div class="section-heading">
+                  <h2 id="diagnosticsHeading">Live Logs</h2>
+                  <span class="badge" id="logCountBadge">0</span>
+                </div>
+                <div class="diagnostics-toolbar">
+                  <label class="compact-field">
+                    <span>Level</span>
+                    <select id="logLevelFilter">
+                      <option value="all">All</option>
+                      <option value="error">Errors</option>
+                      <option value="warn">Warnings</option>
+                      <option value="info">Info</option>
+                    </select>
+                  </label>
+                  <label class="compact-field">
+                    <span>Search</span>
+                    <input id="logSearchInput" type="search" placeholder="startup, import, sync">
+                  </label>
+                </div>
+                <div class="diagnostics-actions">
+                  <button class="tool-button" id="exportLogsButton" type="button" title="Export logs">
+                    <span data-icon="download"></span>
+                    <span>Export</span>
+                  </button>
+                  <button class="tool-button" id="clearLogsButton" type="button" title="Clear logs">
+                    <span data-icon="trash"></span>
+                    <span>Clear</span>
+                  </button>
+                </div>
+                <div class="log-list" id="logList" aria-live="polite"></div>
+              </div>
+            </aside>
+          </div>
+        </section>
+
+        <section class="tab-panel" id="loadoutPanel">
+          <div class="loadout-layout">
+            <div class="loadout-main">
+              <div class="section-heading wide-heading">
+                <h2>Loadout Sheet</h2>
+                <label class="compact-field inline-field">
+                  <span>Task</span>
+                  <select id="loadoutTaskSelect"></select>
+                </label>
+              </div>
+              <div class="loadout-grid" id="loadoutGrid"></div>
+            </div>
+            <aside class="notes-panel" aria-labelledby="notesHeading">
+              <div class="section-heading">
+                <h2 id="notesHeading">Notes</h2>
+                <button class="icon-button" id="saveNoteButton" type="button" title="Save note" aria-label="Save note"></button>
+              </div>
+              <textarea id="taskNoteInput" rows="12" placeholder="Personal drops, swaps, route, prayer setup"></textarea>
+            </aside>
+          </div>
+        </section>
+
+        <section class="tab-panel" id="atlasPanel">
+          <div class="atlas-layout">
+            <div class="atlas-main">
+              <div class="section-heading wide-heading">
+                <h2>Location Atlas</h2>
+                <label class="compact-field inline-field">
+                  <span>Zone</span>
+                  <select id="atlasZoneSelect"></select>
+                </label>
+                <label class="compact-field inline-field">
+                  <span>Task filter</span>
+                  <input id="atlasTaskFilterInput" type="search" placeholder="Hydra, demons, bosses">
+                </label>
+              </div>
+              <div class="atlas-map" id="atlasMap" aria-label="Interactive Slayer location map"></div>
+              <div class="atlas-hotspot-list" id="atlasHotspotList"></div>
+            </div>
+            <aside class="atlas-side" aria-labelledby="atlasLocationName">
+              <div class="section-heading">
+                <h2 id="atlasLocationName">Pick a location</h2>
+                <span class="badge" id="atlasDangerBadge">Atlas</span>
+              </div>
+              <p id="atlasLocationSummary" class="atlas-summary"></p>
+              <dl class="task-detail atlas-detail" id="atlasLocationDetails"></dl>
+              <div class="atlas-linked" id="atlasLinkedTasks"></div>
+            </aside>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <aside class="task-drawer" id="taskDrawer" aria-hidden="true">
+      <button class="drawer-backdrop" type="button" data-close-detail aria-label="Close task details"></button>
+      <section class="drawer-panel" role="dialog" aria-modal="true" aria-labelledby="taskDrawerTitle">
+        <div class="drawer-header">
+          <div>
+            <span class="eyebrow">Task Detail</span>
+            <h2 id="taskDrawerTitle">Task</h2>
+          </div>
+          <div class="drawer-actions">
+            <span class="badge" id="taskDrawerBadge">Score</span>
+            <button class="icon-button" id="closeTaskDrawerButton" type="button" title="Close details" aria-label="Close details"></button>
+          </div>
+        </div>
+        <div id="taskDrawerBody" class="drawer-body"></div>
+      </section>
+    </aside>
+    <script>
+      window.addEventListener("error", function (event) {
+        if (!event.target || event.target.tagName !== "SCRIPT") return;
+        var status = document.getElementById("appStatus");
+        var message = document.getElementById("appStatusMessage");
+        if (!status || status.classList.contains("hidden")) return;
+        status.classList.add("error");
+        if (message) message.textContent = "A required app file failed to load. Check the folder structure and refresh.";
+        if (window.SLAYER_LOGGER) {
+          window.SLAYER_LOGGER.error("Script failed to load", { file: event.target.getAttribute("src") }, "asset");
+        }
+      }, true);
+    </script>
+    <script src="js/logger.js"></script>
+    <script src="data/masters.js"></script>
+    <script src="data/regular.js"></script>
+    <script src="data/bosses.js"></script>
+    <script src="data/locations.js"></script>
+    <script src="data/image-overrides.js"></script>
+    <script src="data/index.js"></script>
+    <script src="data/image-urls.js"></script>
+    <script src="js/config.js"></script>
+    <script src="js/logic.js"></script>
+    <script src="js/ui.js"></script>
+    <script src="js/shell.js"></script>
+    <script src="js/sync.js"></script>
+    <script src="js/account.js"></script>
+    <script src="js/profile.js"></script>
+    <script src="js/storage.js"></script>
+    <script src="js/media.js"></script>
+    <script src="js/detail.js"></script>
+    <script src="js/atlas.js"></script>
+    <script src="js/planner.js"></script>
+    <script src="js/tasks.js"></script>
+    <script src="js/loadout.js"></script>
+    <script src="js/assignment.js"></script>
+    <script src="js/persistence.js"></script>
+    <script src="js/diagnostics.js"></script>
+    <script src="js/app.js"></script>
+    <script src="js/pwa.js"></script>
+  </body>
+</html>

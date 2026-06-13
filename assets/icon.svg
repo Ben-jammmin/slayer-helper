@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Slayer Helper icon">
+  <rect width="512" height="512" rx="84" fill="#15170f"/>
+  <path d="M256 72 392 126v106c0 96-58 169-136 208-78-39-136-112-136-208V126l136-54Z" fill="#23261b" stroke="#d6ab45" stroke-width="26"/>
+  <path d="M181 175h150l-28 72 58 26-118 119 27-86-73-22 50-51-66-58Z" fill="#d6ab45"/>
+  <path d="M176 177h160" stroke="#f4ecd8" stroke-width="18" stroke-linecap="round" opacity=".28"/>
+</svg>

@@ -1,0 +1,3012 @@
+[
+  {
+    "id": "aberrant-spectres",
+    "name": "Aberrant spectres",
+    "level": 60,
+    "category": "Undead",
+    "masters": [
+      "chaeldar",
+      "konar",
+      "nieve",
+      "duradel"
+    ],
+    "locations": [
+      "Slayer Tower",
+      "Catacombs of Kourend",
+      "Stronghold Slayer Cave"
+    ],
+    "item": "Nose peg or slayer helmet",
+    "protect": "Protect from Magic for comfort",
+    "style": "Melee or ranged",
+    "weakness": "Salve amulet works on undead",
+    "cannon": false,
+    "barrage": false,
+    "superior": true,
+    "frequency": 3,
+    "ratings": {
+      "xp": 3,
+      "gp": 3,
+      "ease": 3,
+      "boss": 0
+    },
+    "notes": "Herb drops are the draw; inventory can fill quickly.",
+    "wiki": "Aberrant_spectre"
+  },
+  {
+    "id": "abyssal-demons",
+    "name": "Abyssal demons",
+    "level": 85,
+    "category": "Demon",
+    "masters": [
+      "konar",
+      "nieve",
+      "duradel"
+    ],
+    "locations": [
+      "Slayer Tower",
+      "Catacombs of Kourend",
+      "Abyssal Area"
+    ],
+    "item": "Arclight or emberlight if charged",
+    "protect": "Protect from Melee",
+    "style": "Melee, barraging in Catacombs",
+    "weakness": "Demonbane weapons",
+    "cannon": false,
+    "barrage": true,
+    "superior": true,
+    "frequency": 4,
+    "ratings": {
+      "xp": 4,
+      "gp": 4,
+      "ease": 4,
+      "boss": 4
+    },
+    "notes": "Abyssal Sire becomes the boss route when unlocked.",
+    "wiki": "Abyssal_demon"
+  },
+  {
+    "id": "adamant-dragons",
+    "name": "Adamant dragons",
+    "level": 1,
+    "category": "Dragon",
+    "masters": [
+      "konar",
+      "nieve",
+      "duradel"
+    ],
+    "locations": [
+      "Lithkren Vault"
+    ],
+    "item": "Antifire, dragonfire shield, stab weapon",
+    "protect": "Protect from Missiles",
+    "style": "Stab melee or ranged",
+    "weakness": "Stab and dragonbane",
+    "cannon": false,
+    "barrage": false,
+    "superior": false,
+    "frequency": 1,
+    "ratings": {
+      "xp": 2,
+      "gp": 4,
+      "ease": 1,
+      "boss": 1
+    },
+    "notes": "Usually a short, high-attention dragon task.",
+    "wiki": "Adamant_dragon"
+  },
+  {
+    "id": "ankou",
+    "name": "Ankou",
+    "level": 1,
+    "category": "Undead",
+    "masters": [
+      "vannaka",
+      "chaeldar",
+      "konar",
+      "krystilia"
+    ],
+    "locations": [
+      "Stronghold of Security",
+      "Catacombs of Kourend",
+      "Wilderness"
+    ],
+    "item": "Prayer gear for aggressive spots",
+    "protect": "Protect from Melee",
+    "style": "Melee, ranged, or magic",
+    "weakness": "Salve amulet works on undead",
+    "cannon": true,
+    "barrage": false,
+    "superior": false,
+    "frequency": 3,
+    "ratings": {
+      "xp": 2,
+      "gp": 2,
+      "ease": 4,
+      "boss": 0
+    },
+    "notes": "Solid early task with low setup pressure.",
+    "wiki": "Ankou"
+  },
+  {
+    "id": "banshees",
+    "name": "Banshees",
+    "level": 15,
+    "category": "Undead",
+    "masters": [
+      "turael",
+      "mazchna",
+      "vannaka",
+      "chaeldar"
+    ],
+    "locations": [
+      "Slayer Tower",
+      "Catacombs of Kourend"
+    ],
+    "item": "Earmuffs or slayer helmet",
+    "protect": "Low damage with correct item",
+    "style": "Melee or ranged",
+    "weakness": "Salve amulet works on undead",
+    "cannon": false,
+    "barrage": false,
+    "superior": true,
+    "frequency": 2,
+    "ratings": {
+      "xp": 1,
+      "gp": 2,
+      "ease": 5,
+      "boss": 0
+    },
+    "notes": "Good reminder task for required headgear checks.",
+    "wiki": "Banshee"
+  },
+  {
+    "id": "basilisks",
+    "name": "Basilisks",
+    "level": 40,
+    "category": "Reptile",
+    "masters": [
+      "vannaka",
+      "chaeldar",
+      "konar",
+      "nieve",
+      "duradel"
+    ],
+    "locations": [
+      "Fremennik Slayer Dungeon",
+      "Jormungand's Prison"
+    ],
+    "item": "Mirror shield or V's shield",
+    "protect": "Protect from Magic at knights",
+    "style": "Melee or ranged",
+    "weakness": "Crush can be comfortable",
+    "cannon": true,
+    "barrage": false,
+    "superior": true,
+    "frequency": 3,
+    "ratings": {
+      "xp": 2,
+      "gp": 4,
+      "ease": 2,
+      "boss": 1
+    },
+    "notes": "Basilisk Knights are the high-value variant.",
+    "wiki": "Basilisk"
+  },
+  {
+    "id": "black-demons",
+    "name": "Black demons",
+    "level": 1,
+    "category": "Demon",
+    "masters": [
+      "vannaka",
+      "chaeldar",
+      "konar",
+      "nieve",
+      "duradel",
+      "krystilia"
+    ],
+    "locations": [
+      "Chasm of Fire",
+      "Catacombs of Kourend",
+      "Taverley Dungeon",
+      "Wilderness"
+    ],
+    "item": "Demonbane weapon or blowpipe",
+    "protect": "Protect from Melee",
+    "style": "Melee or ranged",
+    "weakness": "Demonbane weapons",
+    "cannon": true,
+    "barrage": false,
+    "superior": false,
+    "frequency": 5,
+    "ratings": {
+      "xp": 3,
+      "gp": 2,
+      "ease": 2,
+      "boss": 5
+    },
+    "notes": "Demonic gorillas or Skotizo can make this worth keeping.",
+    "wiki": "Black_demon"
+  },
+  {
+    "id": "black-dragons",
+    "name": "Black dragons",
+    "level": 1,
+    "category": "Dragon",
+    "masters": [
+      "vannaka",
+      "konar",
+      "nieve",
+      "duradel",
+      "krystilia"
+    ],
+    "locations": [
+      "Taverley Dungeon",
+      "Myths' Guild",
+      "Wilderness",
+      "Evil Chicken's Lair"
+    ],
+    "item": "Antifire and dragonfire protection",
+    "protect": "Protect from Melee or Magic by variant",
+    "style": "Ranged or dragonbane",
+    "weakness": "Dragonbane weapons",
+    "cannon": false,
+    "barrage": false,
+    "superior": false,
+    "frequency": 2,
+    "ratings": {
+      "xp": 2,
+      "gp": 4,
+      "ease": 3,
+      "boss": 4
+    },
+    "notes": "King Black Dragon and Brutal black dragons are common routes.",
+    "wiki": "Black_dragon"
+  },
+  {
+    "id": "bloodvelds",
+    "name": "Bloodvelds",
+    "level": 50,
+    "category": "Demon",
+    "masters": [
+      "chaeldar",
+      "konar",
+      "nieve",
+      "duradel"
+    ],
+    "locations": [
+      "Slayer Tower",
+      "Catacombs of Kourend",
+      "Stronghold Slayer Cave",
+      "Iorwerth Dungeon"
+    ],
+    "item": "High magic defence or prayer gear",
+    "protect": "Protect from Melee",
+    "style": "Melee, ranged, or cannon spots",
+    "weakness": "Demonbane is optional",
+    "cannon": true,
+    "barrage": false,
+    "superior": true,
+    "frequency": 5,
+    "ratings": {
+      "xp": 4,
+      "gp": 3,
+      "ease": 5,
+      "boss": 0
+    },
+    "notes": "Usually a keep task for relaxed XP.",
+    "wiki": "Bloodveld"
+  },
+  {
+    "id": "blue-dragons",
+    "name": "Blue dragons",
+    "level": 1,
+    "category": "Dragon",
+    "masters": [
+      "vannaka",
+      "chaeldar",
+      "konar",
+      "nieve",
+      "duradel"
+    ],
+    "locations": [
+      "Taverley Dungeon",
+      "Corsair Cove Dungeon",
+      "Myths' Guild"
+    ],
+    "item": "Antifire and dragonfire protection",
+    "protect": "Protect from Melee for baby variants",
+    "style": "Ranged, melee, or dragonbane",
+    "weakness": "Dragonbane weapons",
+    "cannon": false,
+    "barrage": false,
+    "superior": false,
+    "frequency": 3,
+    "ratings": {
+      "xp": 2,
+      "gp": 3,
+      "ease": 3,
+      "boss": 3
+    },
+    "notes": "Vorkath is often the reason to keep the task.",
+    "wiki": "Blue_dragon"
+  },
+  {
+    "id": "cave-horrors",
+    "name": "Cave horrors",
+    "level": 58,
+    "category": "Horror",
+    "masters": [
+      "chaeldar",
+      "konar",
+      "nieve",
+      "duradel"
+    ],
+    "locations": [
+      "Mos Le'Harmless Cave"
+    ],
+    "item": "Witchwood icon or slayer helmet",
+    "protect": "Protect from Melee",
+    "style": "Melee or ranged",
+    "weakness": "Crush or ranged",
+    "cannon": false,
+    "barrage": false,
+    "superior": true,
+    "frequency": 2,
+    "ratings": {
+      "xp": 2,
+      "gp": 3,
+      "ease": 3,
+      "boss": 0
+    },
+    "notes": "Black mask chance makes the unlock memorable.",
+    "wiki": "Cave_horror"
+  },
+  {
+    "id": "cave-kraken",
+    "name": "Cave kraken",
+    "level": 87,
+    "category": "Kraken",
+    "masters": [
+      "konar",
+      "nieve",
+      "duradel"
+    ],
+    "locations": [
+      "Kraken Cove"
+    ],
+    "item": "Trident, magic damage gear",
+    "protect": "Magic defence over protection prayer",
+    "style": "Magic",
+    "weakness": "Magic",
+    "cannon": false,
+    "barrage": false,
+    "superior": false,
+    "frequency": 3,
+    "ratings": {
+      "xp": 2,
+      "gp": 5,
+      "ease": 5,
+      "boss": 5
+    },
+    "notes": "Kraken boss is simple and profitable.",
+    "wiki": "Cave_kraken"
+  },
+  {
+    "id": "dagannoth",
+    "name": "Dagannoth",
+    "level": 1,
+    "category": "Creature",
+    "masters": [
+      "vannaka",
+      "chaeldar",
+      "konar",
+      "nieve",
+      "duradel"
+    ],
+    "locations": [
+      "Lighthouse",
+      "Catacombs of Kourend",
+      "Waterbirth Island"
+    ],
+    "item": "Cannon for Lighthouse",
+    "protect": "Protect from Melee in multi",
+    "style": "Cannon, melee, or ranged",
+    "weakness": "Crush varies by variant",
+    "cannon": true,
+    "barrage": false,
+    "superior": false,
+    "frequency": 4,
+    "ratings": {
+      "xp": 5,
+      "gp": 2,
+      "ease": 4,
+      "boss": 4
+    },
+    "notes": "Dagannoth Kings are a boss option.",
+    "wiki": "Dagannoth"
+  },
+  {
+    "id": "dark-beasts",
+    "name": "Dark beasts",
+    "level": 90,
+    "category": "Beast",
+    "masters": [
+      "konar",
+      "nieve",
+      "duradel"
+    ],
+    "locations": [
+      "Mourner Tunnels",
+      "Iorwerth Dungeon"
+    ],
+    "item": "Crystal or ranged setup",
+    "protect": "Protect from Melee",
+    "style": "Ranged or melee",
+    "weakness": "Ranged is comfortable",
+    "cannon": true,
+    "barrage": false,
+    "superior": true,
+    "frequency": 2,
+    "ratings": {
+      "xp": 3,
+      "gp": 3,
+      "ease": 4,
+      "boss": 0
+    },
+    "notes": "Short high-level task with superior chance.",
+    "wiki": "Dark_beast"
+  },
+  {
+    "id": "drakes",
+    "name": "Drakes",
+    "level": 84,
+    "category": "Dragon",
+    "masters": [
+      "konar",
+      "nieve",
+      "duradel"
+    ],
+    "locations": [
+      "Karuulm Slayer Dungeon"
+    ],
+    "item": "Boots of stone, brimstone boots, or granite boots",
+    "protect": "Protect from Missiles",
+    "style": "Ranged or stab melee",
+    "weakness": "Stab and ranged",
+    "cannon": false,
+    "barrage": false,
+    "superior": false,
+    "frequency": 2,
+    "ratings": {
+      "xp": 2,
+      "gp": 3,
+      "ease": 2,
+      "boss": 0
+    },
+    "notes": "Often skipped unless chasing uniques.",
+    "wiki": "Drake"
+  },
+  {
+    "id": "dust-devils",
+    "name": "Dust devils",
+    "level": 65,
+    "category": "Demon",
+    "masters": [
+      "chaeldar",
+      "konar",
+      "nieve",
+      "duradel"
+    ],
+    "locations": [
+      "Smoke Dungeon",
+      "Catacombs of Kourend"
+    ],
+    "item": "Facemask or slayer helmet",
+    "protect": "Protect from Melee while stacking",
+    "style": "Ice burst or barrage",
+    "weakness": "Magic in multi spots",
+    "cannon": true,
+    "barrage": true,
+    "superior": true,
+    "frequency": 4,
+    "ratings": {
+      "xp": 5,
+      "gp": 4,
+      "ease": 4,
+      "boss": 0
+    },
+    "notes": "One of the classic burst tasks.",
+    "wiki": "Dust_devil"
+  },
+  {
+    "id": "elves",
+    "name": "Elves",
+    "level": 1,
+    "category": "Humanoid",
+    "masters": [
+      "chaeldar",
+      "konar",
+      "nieve",
+      "duradel"
+    ],
+    "locations": [
+      "Lletya",
+      "Prifddinas",
+      "Iorwerth Dungeon"
+    ],
+    "item": "Teleport crystal for routing",
+    "protect": "Protect from Melee or Ranged",
+    "style": "Melee, ranged, or cannon",
+    "weakness": "Ranged can simplify movement",
+    "cannon": true,
+    "barrage": false,
+    "superior": false,
+    "frequency": 2,
+    "ratings": {
+      "xp": 2,
+      "gp": 3,
+      "ease": 2,
+      "boss": 0
+    },
+    "notes": "Personal preference task after elf questlines.",
+    "wiki": "Elf"
+  },
+  {
+    "id": "fossil-island-wyverns",
+    "name": "Fossil Island wyverns",
+    "level": 66,
+    "category": "Wyvern",
+    "masters": [
+      "konar",
+      "nieve",
+      "duradel"
+    ],
+    "locations": [
+      "Wyvern Cave"
+    ],
+    "item": "Elemental, mind, dragonfire, or ancient wyvern shield",
+    "protect": "Protect from Ranged",
+    "style": "Ranged or stab melee",
+    "weakness": "Ranged",
+    "cannon": false,
+    "barrage": false,
+    "superior": false,
+    "frequency": 2,
+    "ratings": {
+      "xp": 2,
+      "gp": 3,
+      "ease": 2,
+      "boss": 0
+    },
+    "notes": "Check shield rules by variant before starting.",
+    "wiki": "Fossil_Island_Wyvern"
+  },
+  {
+    "id": "gargoyles",
+    "name": "Gargoyles",
+    "level": 75,
+    "category": "Gargoyle",
+    "masters": [
+      "chaeldar",
+      "konar",
+      "nieve",
+      "duradel"
+    ],
+    "locations": [
+      "Slayer Tower"
+    ],
+    "item": "Rock hammer or gargoyle smasher unlock",
+    "protect": "Protect from Melee",
+    "style": "Melee",
+    "weakness": "Crush",
+    "cannon": false,
+    "barrage": false,
+    "superior": true,
+    "frequency": 4,
+    "ratings": {
+      "xp": 3,
+      "gp": 4,
+      "ease": 4,
+      "boss": 3
+    },
+    "notes": "Grotesque Guardians are the boss route.",
+    "wiki": "Gargoyle"
+  },
+  {
+    "id": "greater-demons",
+    "name": "Greater demons",
+    "level": 1,
+    "category": "Demon",
+    "masters": [
+      "vannaka",
+      "chaeldar",
+      "konar",
+      "nieve",
+      "duradel",
+      "krystilia"
+    ],
+    "locations": [
+      "Chasm of Fire",
+      "Catacombs of Kourend",
+      "Wilderness"
+    ],
+    "item": "Demonbane weapon",
+    "protect": "Protect from Melee",
+    "style": "Melee or ranged",
+    "weakness": "Demonbane weapons",
+    "cannon": true,
+    "barrage": false,
+    "superior": false,
+    "frequency": 4,
+    "ratings": {
+      "xp": 3,
+      "gp": 2,
+      "ease": 3,
+      "boss": 5
+    },
+    "notes": "K'ril, Skotizo, and wilderness bosses can count by route.",
+    "wiki": "Greater_demon"
+  },
+  {
+    "id": "hellhounds",
+    "name": "Hellhounds",
+    "level": 1,
+    "category": "Demon",
+    "masters": [
+      "vannaka",
+      "chaeldar",
+      "konar",
+      "nieve",
+      "duradel",
+      "krystilia"
+    ],
+    "locations": [
+      "Taverley Dungeon",
+      "Catacombs of Kourend",
+      "Stronghold Slayer Cave",
+      "Wilderness"
+    ],
+    "item": "High prayer gear",
+    "protect": "Protect from Melee",
+    "style": "Melee, ranged, or cannon",
+    "weakness": "Demonbane weapons",
+    "cannon": true,
+    "barrage": false,
+    "superior": false,
+    "frequency": 5,
+    "ratings": {
+      "xp": 3,
+      "gp": 2,
+      "ease": 4,
+      "boss": 5
+    },
+    "notes": "Cerberus is the main reason to keep at high Slayer.",
+    "wiki": "Hellhound"
+  },
+  {
+    "id": "hydras",
+    "name": "Hydras",
+    "level": 95,
+    "category": "Dragon",
+    "masters": [
+      "konar"
+    ],
+    "locations": [
+      "Karuulm Slayer Dungeon"
+    ],
+    "item": "Boots of stone, brimstone boots, or granite boots",
+    "protect": "Prayer switches by variant",
+    "style": "Ranged or melee",
+    "weakness": "Ranged for Alchemical Hydra",
+    "cannon": false,
+    "barrage": false,
+    "superior": false,
+    "frequency": 3,
+    "ratings": {
+      "xp": 4,
+      "gp": 5,
+      "ease": 3,
+      "boss": 5
+    },
+    "notes": "Konar-only task; Alchemical Hydra needs a hydra assignment.",
+    "wiki": "Hydra"
+  },
+  {
+    "id": "kalphites",
+    "name": "Kalphites",
+    "level": 1,
+    "category": "Kalphite",
+    "masters": [
+      "vannaka",
+      "chaeldar",
+      "konar",
+      "nieve",
+      "duradel"
+    ],
+    "locations": [
+      "Kalphite Lair",
+      "Kalphite Cave"
+    ],
+    "item": "Rope for first lair entry, cannon for soldiers",
+    "protect": "Protect from Melee",
+    "style": "Cannon, melee, or ranged",
+    "weakness": "Crush by variant",
+    "cannon": true,
+    "barrage": false,
+    "superior": false,
+    "frequency": 4,
+    "ratings": {
+      "xp": 4,
+      "gp": 2,
+      "ease": 4,
+      "boss": 3
+    },
+    "notes": "Kalphite Queen is optional bossing.",
+    "wiki": "Kalphite"
+  },
+  {
+    "id": "kurask",
+    "name": "Kurask",
+    "level": 70,
+    "category": "Creature",
+    "masters": [
+      "chaeldar",
+      "konar",
+      "nieve",
+      "duradel"
+    ],
+    "locations": [
+      "Fremennik Slayer Dungeon",
+      "Iorwerth Dungeon"
+    ],
+    "item": "Leaf-bladed weapon or broad bolts",
+    "protect": "Protect from Melee",
+    "style": "Melee or ranged",
+    "weakness": "Leaf-bladed weapons",
+    "cannon": false,
+    "barrage": false,
+    "superior": true,
+    "frequency": 3,
+    "ratings": {
+      "xp": 3,
+      "gp": 4,
+      "ease": 4,
+      "boss": 0
+    },
+    "notes": "Reliable low-intensity money task.",
+    "wiki": "Kurask"
+  },
+  {
+    "id": "lizardmen",
+    "name": "Lizardmen",
+    "level": 1,
+    "category": "Lizardman",
+    "masters": [
+      "chaeldar",
+      "konar",
+      "nieve",
+      "duradel"
+    ],
+    "locations": [
+      "Lizardman Canyon",
+      "Lizardman Settlement",
+      "Molch"
+    ],
+    "item": "Shayzien armour for shamans",
+    "protect": "Protect from Missiles",
+    "style": "Ranged",
+    "weakness": "Ranged",
+    "cannon": true,
+    "barrage": false,
+    "superior": false,
+    "frequency": 3,
+    "ratings": {
+      "xp": 3,
+      "gp": 4,
+      "ease": 3,
+      "boss": 1
+    },
+    "notes": "Lizardman shamans are the dragon warhammer route.",
+    "wiki": "Lizardman"
+  },
+  {
+    "id": "mithril-dragons",
+    "name": "Mithril dragons",
+    "level": 1,
+    "category": "Dragon",
+    "masters": [
+      "konar",
+      "nieve",
+      "duradel"
+    ],
+    "locations": [
+      "Ancient Cavern"
+    ],
+    "item": "Antifire, dragonfire protection, stab weapon",
+    "protect": "Protect from Magic",
+    "style": "Stab melee or ranged",
+    "weakness": "Stab and dragonbane",
+    "cannon": false,
+    "barrage": false,
+    "superior": false,
+    "frequency": 1,
+    "ratings": {
+      "xp": 2,
+      "gp": 3,
+      "ease": 1,
+      "boss": 0
+    },
+    "notes": "Usually a short unlock-gated task.",
+    "wiki": "Mithril_dragon"
+  },
+  {
+    "id": "nechryael",
+    "name": "Nechryael",
+    "level": 80,
+    "category": "Demon",
+    "masters": [
+      "konar",
+      "nieve",
+      "duradel"
+    ],
+    "locations": [
+      "Slayer Tower",
+      "Catacombs of Kourend",
+      "Iorwerth Dungeon"
+    ],
+    "item": "Ancient magicks for Catacombs",
+    "protect": "Protect from Melee while stacking",
+    "style": "Ice burst or barrage",
+    "weakness": "Magic in multi spots",
+    "cannon": false,
+    "barrage": true,
+    "superior": true,
+    "frequency": 4,
+    "ratings": {
+      "xp": 5,
+      "gp": 4,
+      "ease": 3,
+      "boss": 0
+    },
+    "notes": "Excellent burst task with alchable drops.",
+    "wiki": "Nechryael"
+  },
+  {
+    "id": "red-dragons",
+    "name": "Red dragons",
+    "level": 1,
+    "category": "Dragon",
+    "masters": [
+      "vannaka",
+      "chaeldar",
+      "konar",
+      "nieve",
+      "duradel"
+    ],
+    "locations": [
+      "Brimhaven Dungeon",
+      "Myths' Guild",
+      "Forthos Dungeon"
+    ],
+    "item": "Antifire and dragonfire protection",
+    "protect": "Protect from Melee",
+    "style": "Ranged, melee, or dragonbane",
+    "weakness": "Dragonbane weapons",
+    "cannon": false,
+    "barrage": false,
+    "superior": false,
+    "frequency": 2,
+    "ratings": {
+      "xp": 2,
+      "gp": 3,
+      "ease": 2,
+      "boss": 0
+    },
+    "notes": "Often skip unless hides/bones are the target.",
+    "wiki": "Red_dragon"
+  },
+  {
+    "id": "rune-dragons",
+    "name": "Rune dragons",
+    "level": 1,
+    "category": "Dragon",
+    "masters": [
+      "konar",
+      "nieve",
+      "duradel"
+    ],
+    "locations": [
+      "Lithkren Vault"
+    ],
+    "item": "Antifire, dragonfire shield, stab weapon",
+    "protect": "Protect from Missiles",
+    "style": "Stab melee or ranged",
+    "weakness": "Stab and dragonbane",
+    "cannon": false,
+    "barrage": false,
+    "superior": false,
+    "frequency": 1,
+    "ratings": {
+      "xp": 2,
+      "gp": 5,
+      "ease": 2,
+      "boss": 1
+    },
+    "notes": "Strong GP if account unlocks and gear are ready.",
+    "wiki": "Rune_dragon"
+  },
+  {
+    "id": "skeletal-wyverns",
+    "name": "Skeletal wyverns",
+    "level": 72,
+    "category": "Wyvern",
+    "masters": [
+      "chaeldar",
+      "konar",
+      "nieve",
+      "duradel"
+    ],
+    "locations": [
+      "Asgarnian Ice Dungeon"
+    ],
+    "item": "Elemental, mind, dragonfire, or ancient wyvern shield",
+    "protect": "Protect from Ranged",
+    "style": "Ranged",
+    "weakness": "Ranged",
+    "cannon": false,
+    "barrage": false,
+    "superior": false,
+    "frequency": 2,
+    "ratings": {
+      "xp": 2,
+      "gp": 4,
+      "ease": 3,
+      "boss": 0
+    },
+    "notes": "Safe spots make the task relaxed.",
+    "wiki": "Skeletal_Wyvern"
+  },
+  {
+    "id": "smoke-devils",
+    "name": "Smoke devils",
+    "level": 93,
+    "category": "Demon",
+    "masters": [
+      "konar",
+      "nieve",
+      "duradel"
+    ],
+    "locations": [
+      "Smoke Devil Dungeon"
+    ],
+    "item": "Facemask or slayer helmet",
+    "protect": "Protect from Ranged or Magic by method",
+    "style": "Barrage or ranged",
+    "weakness": "Magic for stacks",
+    "cannon": true,
+    "barrage": true,
+    "superior": true,
+    "frequency": 3,
+    "ratings": {
+      "xp": 5,
+      "gp": 4,
+      "ease": 3,
+      "boss": 5
+    },
+    "notes": "Thermonuclear smoke devil requires a smoke devil task.",
+    "wiki": "Smoke_devil"
+  },
+  {
+    "id": "spiritual-creatures",
+    "name": "Spiritual creatures",
+    "level": 63,
+    "category": "God Wars",
+    "masters": [
+      "konar",
+      "nieve",
+      "duradel"
+    ],
+    "locations": [
+      "God Wars Dungeon"
+    ],
+    "item": "Relevant god item",
+    "protect": "Protection prayer by faction",
+    "style": "Melee or ranged",
+    "weakness": "Varies by creature",
+    "cannon": false,
+    "barrage": false,
+    "superior": true,
+    "frequency": 2,
+    "ratings": {
+      "xp": 2,
+      "gp": 3,
+      "ease": 2,
+      "boss": 0
+    },
+    "notes": "Spiritual mages are the common profit target.",
+    "wiki": "Spiritual_creature"
+  },
+  {
+    "id": "suqahs",
+    "name": "Suqahs",
+    "level": 1,
+    "category": "Lunar",
+    "masters": [
+      "chaeldar",
+      "nieve",
+      "duradel"
+    ],
+    "locations": [
+      "Lunar Isle"
+    ],
+    "item": "Cannon and prayer gear",
+    "protect": "Protect from Melee",
+    "style": "Cannon plus melee",
+    "weakness": "Melee",
+    "cannon": true,
+    "barrage": false,
+    "superior": false,
+    "frequency": 3,
+    "ratings": {
+      "xp": 4,
+      "gp": 1,
+      "ease": 3,
+      "boss": 0
+    },
+    "notes": "Fast task once Lunar Isle route is unlocked.",
+    "wiki": "Suqah"
+  },
+  {
+    "id": "trolls",
+    "name": "Trolls",
+    "level": 1,
+    "category": "Troll",
+    "masters": [
+      "vannaka",
+      "chaeldar",
+      "konar",
+      "nieve",
+      "duradel",
+      "krystilia"
+    ],
+    "locations": [
+      "Death Plateau",
+      "Troll Stronghold",
+      "Jatizso",
+      "Wilderness"
+    ],
+    "item": "Cannon for multi spots",
+    "protect": "Protect from Melee or Missiles",
+    "style": "Cannon, melee, or ranged",
+    "weakness": "Crush",
+    "cannon": true,
+    "barrage": false,
+    "superior": false,
+    "frequency": 3,
+    "ratings": {
+      "xp": 3,
+      "gp": 2,
+      "ease": 3,
+      "boss": 0
+    },
+    "notes": "Ice trolls are popular for cannon XP.",
+    "wiki": "Troll"
+  },
+  {
+    "id": "turoth",
+    "name": "Turoth",
+    "level": 55,
+    "category": "Creature",
+    "masters": [
+      "chaeldar",
+      "konar",
+      "nieve",
+      "duradel"
+    ],
+    "locations": [
+      "Fremennik Slayer Dungeon",
+      "Iorwerth Dungeon"
+    ],
+    "item": "Leaf-bladed weapon or broad bolts",
+    "protect": "Protect from Melee",
+    "style": "Melee or ranged",
+    "weakness": "Leaf-bladed weapons",
+    "cannon": false,
+    "barrage": false,
+    "superior": true,
+    "frequency": 3,
+    "ratings": {
+      "xp": 2,
+      "gp": 2,
+      "ease": 3,
+      "boss": 0
+    },
+    "notes": "Notable for required weapon restrictions.",
+    "wiki": "Turoth"
+  },
+  {
+    "id": "vampyres",
+    "name": "Vampyres",
+    "level": 1,
+    "category": "Vampyre",
+    "masters": [
+      "mazchna",
+      "vannaka",
+      "chaeldar",
+      "konar",
+      "nieve",
+      "duradel"
+    ],
+    "locations": [
+      "Morytania",
+      "Darkmeyer",
+      "Slepe"
+    ],
+    "item": "Ivandis flail, blisterwood flail, or blisterwood weapons",
+    "protect": "Protect from Melee",
+    "style": "Melee",
+    "weakness": "Vampyre-specific weapons",
+    "cannon": false,
+    "barrage": false,
+    "superior": false,
+    "frequency": 2,
+    "ratings": {
+      "xp": 2,
+      "gp": 4,
+      "ease": 2,
+      "boss": 2
+    },
+    "notes": "Vyrewatch Sentinels are the common AFK route.",
+    "wiki": "Vampyre"
+  },
+  {
+    "id": "wyrms",
+    "name": "Wyrms",
+    "level": 62,
+    "category": "Dragon",
+    "masters": [
+      "chaeldar",
+      "konar",
+      "nieve",
+      "duradel"
+    ],
+    "locations": [
+      "Karuulm Slayer Dungeon"
+    ],
+    "item": "Boots of stone, brimstone boots, or granite boots",
+    "protect": "Protect from Magic or Melee by distance",
+    "style": "Ranged or melee",
+    "weakness": "Stab and ranged",
+    "cannon": false,
+    "barrage": false,
+    "superior": false,
+    "frequency": 3,
+    "ratings": {
+      "xp": 3,
+      "gp": 3,
+      "ease": 3,
+      "boss": 0
+    },
+    "notes": "Early Karuulm task with useful bone and alch drops.",
+    "wiki": "Wyrm"
+  },
+  {
+    "id": "araxytes",
+    "name": "Araxytes",
+    "level": 92,
+    "category": "Spider",
+    "masters": [
+      "nieve",
+      "duradel"
+    ],
+    "locations": [
+      "Morytania Spider Cave"
+    ],
+    "item": "Anti-venom, slash or ranged setup",
+    "protect": "Protect from Melee with mechanic awareness",
+    "style": "Melee or ranged",
+    "weakness": "Slash",
+    "cannon": false,
+    "barrage": false,
+    "superior": true,
+    "frequency": 3,
+    "ratings": {
+      "xp": 4,
+      "gp": 4,
+      "ease": 2,
+      "boss": 5
+    },
+    "notes": "High-level spider task that opens the Araxxor route.",
+    "wiki": "Araxyte"
+  },
+  {
+    "id": "aviansies",
+    "name": "Aviansies",
+    "level": 1,
+    "category": "God Wars",
+    "masters": [
+      "krystilia",
+      "chaeldar",
+      "konar",
+      "nieve",
+      "duradel"
+    ],
+    "locations": [
+      "God Wars Dungeon",
+      "Wilderness God Wars Dungeon"
+    ],
+    "item": "Ranged or magic attack style, god item protection",
+    "protect": "Protect from Missiles",
+    "style": "Ranged or magic",
+    "weakness": "Ranged and magic",
+    "cannon": false,
+    "barrage": false,
+    "superior": false,
+    "frequency": 3,
+    "ratings": {
+      "xp": 2,
+      "gp": 3,
+      "ease": 3,
+      "boss": 5
+    },
+    "notes": "Unlock task that can route into Kree'arra.",
+    "wiki": "Aviansie"
+  },
+  {
+    "id": "fire-giants",
+    "name": "Fire giants",
+    "level": 1,
+    "category": "Giant",
+    "masters": [
+      "krystilia",
+      "vannaka",
+      "chaeldar",
+      "konar",
+      "nieve",
+      "duradel"
+    ],
+    "locations": [
+      "Brimhaven Dungeon",
+      "Waterfall Dungeon",
+      "Catacombs of Kourend",
+      "Smoke Dungeon"
+    ],
+    "item": "Cannon where allowed",
+    "protect": "Protect from Melee",
+    "style": "Melee, ranged, or cannon",
+    "weakness": "Crush or ranged",
+    "cannon": true,
+    "barrage": false,
+    "superior": false,
+    "frequency": 3,
+    "ratings": {
+      "xp": 3,
+      "gp": 2,
+      "ease": 4,
+      "boss": 3
+    },
+    "notes": "Broad midgame task; Branda the Fire Queen can count through Royal Titans.",
+    "wiki": "Fire_giant"
+  },
+  {
+    "id": "green-dragons",
+    "name": "Green dragons",
+    "level": 1,
+    "category": "Dragon",
+    "masters": [
+      "krystilia"
+    ],
+    "locations": [
+      "Wilderness",
+      "Myths' Guild"
+    ],
+    "item": "Antifire and dragonfire protection",
+    "protect": "Protect from Melee",
+    "style": "Ranged, melee, or dragonbane",
+    "weakness": "Dragonbane weapons",
+    "cannon": false,
+    "barrage": false,
+    "superior": false,
+    "frequency": 2,
+    "ratings": {
+      "xp": 2,
+      "gp": 3,
+      "ease": 3,
+      "boss": 1
+    },
+    "notes": "Common Wilderness dragon task with low setup but PK risk.",
+    "wiki": "Green_dragon"
+  },
+  {
+    "id": "gryphons",
+    "name": "Gryphons",
+    "level": 51,
+    "category": "Gryphon",
+    "masters": [
+      "vannaka",
+      "chaeldar",
+      "nieve",
+      "duradel"
+    ],
+    "locations": [
+      "The Great Conch",
+      "Shellbane Gryphon Cave"
+    ],
+    "item": "Tortugan shield detail or quest-specific access",
+    "protect": "Protect from Melee",
+    "style": "Melee",
+    "weakness": "Mechanic dependent",
+    "cannon": false,
+    "barrage": false,
+    "superior": true,
+    "frequency": 2,
+    "ratings": {
+      "xp": 2,
+      "gp": 2,
+      "ease": 3,
+      "boss": 3
+    },
+    "notes": "Newer Slayer route tied to Shellbane Gryphon.",
+    "wiki": "Gryphon"
+  },
+  {
+    "id": "hill-giants",
+    "name": "Hill giants",
+    "level": 1,
+    "category": "Giant",
+    "masters": [
+      "krystilia",
+      "mazchna",
+      "vannaka"
+    ],
+    "locations": [
+      "Edgeville Dungeon",
+      "Catacombs of Kourend",
+      "Wilderness"
+    ],
+    "item": "Giant key if going to Obor",
+    "protect": "Protect from Melee",
+    "style": "Melee or ranged",
+    "weakness": "Ranged or crush",
+    "cannon": true,
+    "barrage": false,
+    "superior": false,
+    "frequency": 2,
+    "ratings": {
+      "xp": 2,
+      "gp": 2,
+      "ease": 5,
+      "boss": 2
+    },
+    "notes": "Early giant task; Obor can count when using giant keys.",
+    "wiki": "Hill_Giant"
+  },
+  {
+    "id": "ice-giants",
+    "name": "Ice giants",
+    "level": 1,
+    "category": "Giant",
+    "masters": [
+      "krystilia",
+      "vannaka"
+    ],
+    "locations": [
+      "Asgarnian Ice Dungeon",
+      "White Wolf Mountain",
+      "Frozen Waste Plateau"
+    ],
+    "item": "Cold-area route supplies",
+    "protect": "Protect from Melee",
+    "style": "Melee or ranged",
+    "weakness": "Fire spells or crush by setup",
+    "cannon": true,
+    "barrage": false,
+    "superior": false,
+    "frequency": 2,
+    "ratings": {
+      "xp": 2,
+      "gp": 2,
+      "ease": 4,
+      "boss": 3
+    },
+    "notes": "Eldric the Ice King can count through Royal Titans.",
+    "wiki": "Ice_giant"
+  },
+  {
+    "id": "lesser-nagua",
+    "name": "Lesser Nagua",
+    "level": 48,
+    "category": "Spectral",
+    "masters": [
+      "chaeldar",
+      "konar"
+    ],
+    "locations": [
+      "Neypotzli",
+      "Ruins of Tapoyauik",
+      "Tonali Cavern"
+    ],
+    "item": "Moons/Varlamore route gear",
+    "protect": "Protect from Magic or Melee by variant",
+    "style": "Melee or magic",
+    "weakness": "Crush and spectral mechanics",
+    "cannon": false,
+    "barrage": false,
+    "superior": false,
+    "frequency": 2,
+    "ratings": {
+      "xp": 3,
+      "gp": 2,
+      "ease": 3,
+      "boss": 3
+    },
+    "notes": "Varlamore Slayer task that can route into Amoxliatl.",
+    "wiki": "Lesser_Nagua"
+  },
+  {
+    "id": "moss-giants",
+    "name": "Moss giants",
+    "level": 1,
+    "category": "Giant",
+    "masters": [
+      "krystilia",
+      "vannaka"
+    ],
+    "locations": [
+      "Varrock Sewers",
+      "Brimhaven Dungeon",
+      "Catacombs of Kourend",
+      "Wilderness"
+    ],
+    "item": "Mossy key if going to Bryophyta",
+    "protect": "Protect from Melee",
+    "style": "Melee or ranged",
+    "weakness": "Ranged or crush",
+    "cannon": true,
+    "barrage": false,
+    "superior": false,
+    "frequency": 2,
+    "ratings": {
+      "xp": 2,
+      "gp": 2,
+      "ease": 5,
+      "boss": 2
+    },
+    "notes": "Early giant task; Bryophyta can count when using mossy keys.",
+    "wiki": "Moss_giant"
+  },
+  {
+    "id": "rats",
+    "name": "Rats",
+    "level": 1,
+    "category": "Rat",
+    "masters": [
+      "turael"
+    ],
+    "locations": [
+      "Varrock Sewers",
+      "Lumbridge Swamp",
+      "Stronghold of Security"
+    ],
+    "item": "Bone weapons if fighting Scurrius",
+    "protect": "Protect from Melee for Scurrius",
+    "style": "Any combat style",
+    "weakness": "Ratbane weapons for Scurrius",
+    "cannon": false,
+    "barrage": false,
+    "superior": false,
+    "frequency": 1,
+    "ratings": {
+      "xp": 3,
+      "gp": 1,
+      "ease": 5,
+      "boss": 2
+    },
+    "notes": "Starter task with Scurrius as the standout boss alternative.",
+    "wiki": "Rat"
+  },
+  {
+    "id": "revenants",
+    "name": "Revenants",
+    "level": 1,
+    "category": "Undead",
+    "masters": [
+      "krystilia"
+    ],
+    "locations": [
+      "Revenant Caves"
+    ],
+    "item": "Bracelet of ethereum, Wilderness risk kit",
+    "protect": "Protect from Ranged or Magic by target",
+    "style": "Ranged, magic, or wilderness weapons",
+    "weakness": "Craw's bow, viggora chainmace, or thamarron sceptre",
+    "cannon": false,
+    "barrage": false,
+    "superior": false,
+    "frequency": 3,
+    "ratings": {
+      "xp": 2,
+      "gp": 5,
+      "ease": 2,
+      "boss": 2
+    },
+    "notes": "High-risk Krystilia task with strong unique potential.",
+    "wiki": "Revenant"
+  },
+  {
+    "id": "skeletons",
+    "name": "Skeletons",
+    "level": 1,
+    "category": "Undead",
+    "masters": [
+      "krystilia",
+      "turael",
+      "mazchna"
+    ],
+    "locations": [
+      "Edgeville Dungeon",
+      "Varrock Sewers",
+      "Barrows",
+      "Wilderness"
+    ],
+    "item": "Salve amulet for undead variants",
+    "protect": "Protect from Melee",
+    "style": "Melee or ranged",
+    "weakness": "Salve amulet and crush",
+    "cannon": true,
+    "barrage": false,
+    "superior": false,
+    "frequency": 2,
+    "ratings": {
+      "xp": 2,
+      "gp": 1,
+      "ease": 5,
+      "boss": 4
+    },
+    "notes": "Vet'ion and Calvar'ion can count through skeleton task routes.",
+    "wiki": "Skeleton"
+  },
+  {
+    "id": "spiders",
+    "name": "Spiders",
+    "level": 1,
+    "category": "Spider",
+    "masters": [
+      "krystilia",
+      "turael"
+    ],
+    "locations": [
+      "Stronghold of Security",
+      "Wilderness",
+      "Morytania Spider Cave",
+      "Forthos Dungeon"
+    ],
+    "item": "Anti-venom for venomous variants",
+    "protect": "Protect from Melee",
+    "style": "Melee, ranged, or crush",
+    "weakness": "Crush for several boss routes",
+    "cannon": false,
+    "barrage": false,
+    "superior": false,
+    "frequency": 2,
+    "ratings": {
+      "xp": 2,
+      "gp": 2,
+      "ease": 4,
+      "boss": 5
+    },
+    "notes": "Can route into Sarachnis, Araxxor, Spindel, or Venenatis depending assignment.",
+    "wiki": "Spider"
+  },
+  {
+    "id": "tzhaar",
+    "name": "TzHaar",
+    "level": 1,
+    "category": "TzHaar",
+    "masters": [
+      "chaeldar",
+      "nieve",
+      "duradel"
+    ],
+    "locations": [
+      "Mor Ul Rek",
+      "TzHaar Fight Cave",
+      "Inferno"
+    ],
+    "item": "TzHaar task unlock, cave/inferno supplies",
+    "protect": "Prayer switches by enemy",
+    "style": "Melee, ranged, or magic",
+    "weakness": "Encounter knowledge",
+    "cannon": false,
+    "barrage": false,
+    "superior": false,
+    "frequency": 2,
+    "ratings": {
+      "xp": 4,
+      "gp": 2,
+      "ease": 2,
+      "boss": 5
+    },
+    "notes": "Unlock task that can become Jad or Zuk route.",
+    "wiki": "TzHaar"
+  },
+  {
+    "category": "Boss",
+    "item": "Demonbane weapon, bludgeon or strong crush, poison management",
+    "protect": "Protect from Missiles during vents, then Melee awareness",
+    "style": "Melee with ranged or magic vent phase",
+    "weakness": "Demonbane and crush",
+    "cannon": false,
+    "barrage": false,
+    "superior": false,
+    "frequency": 3,
+    "bossType": "Boss Slayer",
+    "assignmentRange": "3-35",
+    "isBoss": true,
+    "id": "abyssal-sire",
+    "name": "Abyssal Sire",
+    "level": 85,
+    "masters": [
+      "konar",
+      "nieve",
+      "duradel"
+    ],
+    "locations": [
+      "Abyssal Nexus"
+    ],
+    "ratings": {
+      "xp": 2,
+      "gp": 4,
+      "ease": 2,
+      "boss": 5
+    },
+    "notes": "Boss Slayer assignment; also an abyssal demon alternative.",
+    "wiki": "Abyssal_Sire",
+    "sourceTask": "Abyssal demons"
+  },
+  {
+    "category": "Boss",
+    "item": "Boots of stone/brimstone/granite, ranged setup, antipoison",
+    "protect": "Prayer switches by phase",
+    "style": "Ranged",
+    "weakness": "Ranged with phase movement",
+    "cannon": false,
+    "barrage": false,
+    "superior": false,
+    "frequency": 3,
+    "bossType": "Boss Slayer",
+    "assignmentRange": "3-35",
+    "isBoss": true,
+    "id": "alchemical-hydra",
+    "name": "Alchemical Hydra",
+    "level": 95,
+    "masters": [
+      "konar"
+    ],
+    "locations": [
+      "Karuulm Slayer Dungeon"
+    ],
+    "ratings": {
+      "xp": 4,
+      "gp": 5,
+      "ease": 3,
+      "boss": 5
+    },
+    "notes": "Boss Slayer assignment; only assigned by Konar.",
+    "wiki": "Alchemical_Hydra",
+    "sourceTask": "Hydras"
+  },
+  {
+    "category": "Boss",
+    "item": "Anti-venom, slash or ranged setup, spider task gear",
+    "protect": "Prayer and movement by phase",
+    "style": "Melee or ranged",
+    "weakness": "Slash and precise movement",
+    "cannon": false,
+    "barrage": false,
+    "superior": false,
+    "frequency": 3,
+    "bossType": "Boss Slayer",
+    "assignmentRange": "3-35",
+    "isBoss": true,
+    "id": "araxxor",
+    "name": "Araxxor",
+    "level": 92,
+    "masters": [
+      "konar",
+      "nieve",
+      "duradel"
+    ],
+    "locations": [
+      "Morytania Spider Cave"
+    ],
+    "ratings": {
+      "xp": 4,
+      "gp": 5,
+      "ease": 2,
+      "boss": 5
+    },
+    "notes": "Boss Slayer assignment; also tied to araxyte/spider routes.",
+    "wiki": "Araxxor",
+    "sourceTask": "Araxytes"
+  },
+  {
+    "category": "Boss",
+    "item": "Spade, prayer potions, magic swap",
+    "protect": "Protection prayer by brother",
+    "style": "Magic with ranged/melee swaps",
+    "weakness": "Magic against melee brothers",
+    "cannon": false,
+    "barrage": false,
+    "superior": false,
+    "frequency": 3,
+    "bossType": "Boss Slayer",
+    "assignmentRange": "3-35",
+    "isBoss": true,
+    "id": "barrows-brothers",
+    "name": "Barrows brothers",
+    "level": 1,
+    "masters": [
+      "konar",
+      "nieve",
+      "duradel"
+    ],
+    "locations": [
+      "Barrows"
+    ],
+    "ratings": {
+      "xp": 2,
+      "gp": 4,
+      "ease": 4,
+      "boss": 3
+    },
+    "notes": "Boss Slayer assignment can be up to 36 kills.",
+    "wiki": "Barrows",
+    "sourceTask": "Boss Slayer"
+  },
+  {
+    "category": "Boss - Wilderness",
+    "item": "Wilderness risk kit, crush or ranged, freezes for Callisto",
+    "protect": "Protect from Missiles, swap for mechanics",
+    "style": "Ranged or crush",
+    "weakness": "Crush, ranged, wilderness control",
+    "cannon": false,
+    "barrage": false,
+    "superior": false,
+    "frequency": 3,
+    "bossType": "Boss Slayer",
+    "assignmentRange": "3-35",
+    "isBoss": true,
+    "id": "callisto-artio",
+    "name": "Callisto / Artio",
+    "level": 1,
+    "masters": [
+      "konar",
+      "nieve",
+      "duradel",
+      "krystilia"
+    ],
+    "locations": [
+      "Callisto's Den",
+      "Hunter's End"
+    ],
+    "wilderness": true,
+    "ratings": {
+      "xp": 2,
+      "gp": 5,
+      "ease": 2,
+      "boss": 5
+    },
+    "notes": "Boss Slayer assignment; Artio can be killed instead.",
+    "wiki": "Callisto",
+    "sourceTask": "Bears"
+  },
+  {
+    "category": "Boss",
+    "item": "Crush weapon, prayer potions, ghost phase supplies",
+    "protect": "Protect from Magic or melee-aware flicking",
+    "style": "Melee",
+    "weakness": "Crush",
+    "cannon": false,
+    "barrage": false,
+    "superior": false,
+    "frequency": 3,
+    "bossType": "Boss Slayer",
+    "assignmentRange": "3-35",
+    "isBoss": true,
+    "id": "cerberus",
+    "name": "Cerberus",
+    "level": 91,
+    "masters": [
+      "konar",
+      "nieve",
+      "duradel"
+    ],
+    "locations": [
+      "Cerberus' Lair"
+    ],
+    "ratings": {
+      "xp": 3,
+      "gp": 5,
+      "ease": 2,
+      "boss": 5
+    },
+    "notes": "Boss Slayer assignment; also a hellhound alternative.",
+    "wiki": "Cerberus",
+    "sourceTask": "Hellhounds"
+  },
+  {
+    "category": "Boss - Wilderness",
+    "item": "Wilderness risk kit, food item management",
+    "protect": "Protect from Magic or Ranged as needed",
+    "style": "Ranged or melee",
+    "weakness": "Wilderness awareness",
+    "cannon": false,
+    "barrage": false,
+    "superior": false,
+    "frequency": 3,
+    "bossType": "Boss Slayer",
+    "assignmentRange": "3-35",
+    "isBoss": true,
+    "id": "chaos-elemental",
+    "name": "Chaos Elemental",
+    "level": 1,
+    "masters": [
+      "konar",
+      "nieve",
+      "duradel",
+      "krystilia"
+    ],
+    "locations": [
+      "West of Rogues' Castle"
+    ],
+    "wilderness": true,
+    "ratings": {
+      "xp": 1,
+      "gp": 3,
+      "ease": 2,
+      "boss": 3
+    },
+    "notes": "Boss Slayer assignment in the Wilderness.",
+    "wiki": "Chaos_Elemental",
+    "sourceTask": "Boss Slayer"
+  },
+  {
+    "category": "Boss - Wilderness",
+    "item": "Wilderness risk kit, ranged setup",
+    "protect": "Protect from Magic",
+    "style": "Ranged",
+    "weakness": "Movement and Wilderness awareness",
+    "cannon": false,
+    "barrage": false,
+    "superior": false,
+    "frequency": 3,
+    "bossType": "Boss Slayer",
+    "assignmentRange": "3-35",
+    "isBoss": true,
+    "id": "chaos-fanatic",
+    "name": "Chaos Fanatic",
+    "level": 1,
+    "masters": [
+      "konar",
+      "nieve",
+      "duradel",
+      "krystilia"
+    ],
+    "locations": [
+      "West of the Lava Maze"
+    ],
+    "wilderness": true,
+    "ratings": {
+      "xp": 1,
+      "gp": 3,
+      "ease": 3,
+      "boss": 3
+    },
+    "notes": "Boss Slayer assignment in the Wilderness.",
+    "wiki": "Chaos_Fanatic",
+    "sourceTask": "Boss Slayer"
+  },
+  {
+    "category": "Boss",
+    "item": "Saradomin item, stamina, ranged or magic kiting setup",
+    "protect": "Protect from Magic",
+    "style": "Ranged or magic kiting",
+    "weakness": "Kiting and room control",
+    "cannon": false,
+    "barrage": false,
+    "superior": false,
+    "frequency": 3,
+    "bossType": "Boss Slayer",
+    "assignmentRange": "3-35",
+    "isBoss": true,
+    "id": "commander-zilyana",
+    "name": "Commander Zilyana",
+    "level": 1,
+    "masters": [
+      "konar",
+      "nieve",
+      "duradel"
+    ],
+    "locations": [
+      "God Wars Dungeon"
+    ],
+    "ratings": {
+      "xp": 2,
+      "gp": 5,
+      "ease": 2,
+      "boss": 5
+    },
+    "notes": "Boss Slayer assignment; requires God Wars access and Agility route.",
+    "wiki": "Commander_Zilyana",
+    "sourceTask": "Boss Slayer"
+  },
+  {
+    "category": "Boss - Wilderness",
+    "item": "Wilderness risk kit or Fossil Island access for substitute",
+    "protect": "Protect from Ranged",
+    "style": "Ranged or magic",
+    "weakness": "Movement from book special",
+    "cannon": false,
+    "barrage": false,
+    "superior": false,
+    "frequency": 3,
+    "bossType": "Boss Slayer",
+    "assignmentRange": "3-35",
+    "isBoss": true,
+    "id": "crazy-archaeologist",
+    "name": "Crazy Archaeologist",
+    "level": 1,
+    "masters": [
+      "konar",
+      "nieve",
+      "duradel",
+      "krystilia"
+    ],
+    "locations": [
+      "Dareeyak ruins",
+      "Tar Swamp"
+    ],
+    "wilderness": true,
+    "ratings": {
+      "xp": 1,
+      "gp": 2,
+      "ease": 4,
+      "boss": 2
+    },
+    "notes": "Deranged Archaeologist can substitute outside Konar assignments.",
+    "wiki": "Crazy_archaeologist",
+    "sourceTask": "Boss Slayer"
+  },
+  {
+    "category": "Boss",
+    "item": "Pet rock/thrownaxe route or partner, tribrid supplies",
+    "protect": "Prayer by king: Magic, Ranged, Melee",
+    "style": "Tribrid or single-king method",
+    "weakness": "Style triangle management",
+    "cannon": false,
+    "barrage": false,
+    "superior": false,
+    "frequency": 3,
+    "bossType": "Boss Slayer",
+    "assignmentRange": "3-35",
+    "isBoss": true,
+    "id": "dagannoth-kings",
+    "name": "Dagannoth Kings",
+    "level": 1,
+    "masters": [
+      "konar",
+      "nieve",
+      "duradel"
+    ],
+    "locations": [
+      "Waterbirth Island Dungeon"
+    ],
+    "ratings": {
+      "xp": 3,
+      "gp": 4,
+      "ease": 2,
+      "boss": 5
+    },
+    "notes": "Boss Slayer assignment; also dagannoth task alternative.",
+    "wiki": "Dagannoth_Kings",
+    "sourceTask": "Dagannoth"
+  },
+  {
+    "category": "Boss",
+    "item": "DT2 completion, slash setup, prep-cycle supplies",
+    "protect": "Protect from Melee with movement checks",
+    "style": "Melee",
+    "weakness": "Slash and rhythm",
+    "cannon": false,
+    "barrage": false,
+    "superior": false,
+    "frequency": 3,
+    "bossType": "Boss Slayer",
+    "assignmentRange": "3-35",
+    "isBoss": true,
+    "id": "duke-sucellus",
+    "name": "Duke Sucellus",
+    "level": 1,
+    "masters": [
+      "konar",
+      "nieve",
+      "duradel"
+    ],
+    "locations": [
+      "Ghorrock Prison"
+    ],
+    "ratings": {
+      "xp": 2,
+      "gp": 5,
+      "ease": 3,
+      "boss": 5
+    },
+    "notes": "Boss Slayer assignment after Desert Treasure II.",
+    "wiki": "Duke_Sucellus",
+    "sourceTask": "Boss Slayer"
+  },
+  {
+    "category": "Boss",
+    "item": "Bandos item, hammer, ranged tank or melee setup",
+    "protect": "Protect from Melee or Ranged method dependent",
+    "style": "Ranged, melee, or tank method",
+    "weakness": "Ranged kiting or defence reduction",
+    "cannon": false,
+    "barrage": false,
+    "superior": false,
+    "frequency": 3,
+    "bossType": "Boss Slayer",
+    "assignmentRange": "3-35",
+    "isBoss": true,
+    "id": "general-graardor",
+    "name": "General Graardor",
+    "level": 1,
+    "masters": [
+      "konar",
+      "nieve",
+      "duradel"
+    ],
+    "locations": [
+      "God Wars Dungeon"
+    ],
+    "ratings": {
+      "xp": 2,
+      "gp": 5,
+      "ease": 2,
+      "boss": 5
+    },
+    "notes": "Boss Slayer assignment; requires God Wars access and Strength route.",
+    "wiki": "General_Graardor",
+    "sourceTask": "Boss Slayer"
+  },
+  {
+    "category": "Boss",
+    "item": "Spade, light source, Falador shield if available",
+    "protect": "Protect from Melee",
+    "style": "Melee or ranged",
+    "weakness": "Tracking and burst damage",
+    "cannon": false,
+    "barrage": false,
+    "superior": false,
+    "frequency": 3,
+    "bossType": "Boss Slayer",
+    "assignmentRange": "3-35",
+    "isBoss": true,
+    "id": "giant-mole",
+    "name": "Giant Mole",
+    "level": 1,
+    "masters": [
+      "konar",
+      "nieve",
+      "duradel"
+    ],
+    "locations": [
+      "Mole Lair"
+    ],
+    "ratings": {
+      "xp": 1,
+      "gp": 3,
+      "ease": 5,
+      "boss": 2
+    },
+    "notes": "Boss Slayer assignment; quick low-pressure boss task.",
+    "wiki": "Giant_Mole",
+    "sourceTask": "Boss Slayer"
+  },
+  {
+    "category": "Boss",
+    "item": "Brittle key unlock, rock hammer/smasher, ranged and melee swaps",
+    "protect": "Protect from Missiles or Magic by phase",
+    "style": "Melee and ranged",
+    "weakness": "Phase swaps",
+    "cannon": false,
+    "barrage": false,
+    "superior": false,
+    "frequency": 3,
+    "bossType": "Boss Slayer",
+    "assignmentRange": "3-35",
+    "isBoss": true,
+    "id": "grotesque-guardians",
+    "name": "Grotesque Guardians",
+    "level": 75,
+    "masters": [
+      "konar",
+      "nieve",
+      "duradel"
+    ],
+    "locations": [
+      "Morytania Slayer Tower"
+    ],
+    "ratings": {
+      "xp": 3,
+      "gp": 4,
+      "ease": 3,
+      "boss": 4
+    },
+    "notes": "Boss Slayer assignment; also a gargoyle alternative.",
+    "wiki": "Grotesque_Guardians",
+    "sourceTask": "Gargoyles"
+  },
+  {
+    "category": "Boss",
+    "item": "Zamorak item, arclight/emberlight or ranged setup",
+    "protect": "Protect from Melee",
+    "style": "Melee or ranged",
+    "weakness": "Demonbane weapons",
+    "cannon": false,
+    "barrage": false,
+    "superior": false,
+    "frequency": 3,
+    "bossType": "Boss Slayer",
+    "assignmentRange": "3-35",
+    "isBoss": true,
+    "id": "kril-tsutsaroth",
+    "name": "K'ril Tsutsaroth",
+    "level": 1,
+    "masters": [
+      "konar",
+      "nieve",
+      "duradel"
+    ],
+    "locations": [
+      "God Wars Dungeon"
+    ],
+    "ratings": {
+      "xp": 2,
+      "gp": 5,
+      "ease": 2,
+      "boss": 5
+    },
+    "notes": "Boss Slayer assignment; also a greater demon route.",
+    "wiki": "K'ril_Tsutsaroth",
+    "sourceTask": "Greater demons"
+  },
+  {
+    "category": "Boss",
+    "item": "Ropes or Desert diary, crush and ranged/magic swap",
+    "protect": "Protection prayer reduces chip but does not solve all damage",
+    "style": "Melee plus ranged or magic",
+    "weakness": "Crush phase one, ranged/magic phase two",
+    "cannon": false,
+    "barrage": false,
+    "superior": false,
+    "frequency": 3,
+    "bossType": "Boss Slayer",
+    "assignmentRange": "3-35",
+    "isBoss": true,
+    "id": "kalphite-queen",
+    "name": "Kalphite Queen",
+    "level": 1,
+    "masters": [
+      "konar",
+      "nieve",
+      "duradel"
+    ],
+    "locations": [
+      "Kalphite Lair"
+    ],
+    "ratings": {
+      "xp": 2,
+      "gp": 3,
+      "ease": 2,
+      "boss": 4
+    },
+    "notes": "Boss Slayer assignment; also a kalphite task alternative.",
+    "wiki": "Kalphite_Queen",
+    "sourceTask": "Kalphites"
+  },
+  {
+    "category": "Boss - Wilderness",
+    "item": "Antifire, dragonfire shield, wilderness entry risk kit",
+    "protect": "Protect from Melee, antifire for dragonfire",
+    "style": "Ranged or dragonbane",
+    "weakness": "Dragonbane weapons",
+    "cannon": false,
+    "barrage": false,
+    "superior": false,
+    "frequency": 3,
+    "bossType": "Boss Slayer",
+    "assignmentRange": "3-35",
+    "isBoss": true,
+    "id": "king-black-dragon",
+    "name": "King Black Dragon",
+    "level": 1,
+    "masters": [
+      "konar",
+      "nieve",
+      "duradel"
+    ],
+    "locations": [
+      "King Black Dragon Lair"
+    ],
+    "wilderness": true,
+    "ratings": {
+      "xp": 2,
+      "gp": 3,
+      "ease": 3,
+      "boss": 4
+    },
+    "notes": "Boss Slayer assignment; lair is safe but access crosses Wilderness.",
+    "wiki": "King_Black_Dragon",
+    "sourceTask": "Black dragons"
+  },
+  {
+    "category": "Boss",
+    "item": "Trident, magic damage gear",
+    "protect": "Magic defence over protection prayer",
+    "style": "Magic",
+    "weakness": "Magic",
+    "cannon": false,
+    "barrage": false,
+    "superior": false,
+    "frequency": 3,
+    "bossType": "Boss Slayer",
+    "assignmentRange": "3-35",
+    "isBoss": true,
+    "id": "kraken-boss",
+    "name": "Kraken",
+    "level": 87,
+    "masters": [
+      "konar",
+      "nieve",
+      "duradel"
+    ],
+    "locations": [
+      "Kraken Cove"
+    ],
+    "ratings": {
+      "xp": 2,
+      "gp": 5,
+      "ease": 5,
+      "boss": 5
+    },
+    "notes": "Boss Slayer assignment; also a cave kraken task route.",
+    "wiki": "Kraken",
+    "sourceTask": "Cave kraken"
+  },
+  {
+    "category": "Boss",
+    "item": "Armadyl item, ranged gear, mith grapple access",
+    "protect": "Protect from Missiles",
+    "style": "Ranged",
+    "weakness": "Ranged DPS and room control",
+    "cannon": false,
+    "barrage": false,
+    "superior": false,
+    "frequency": 3,
+    "bossType": "Boss Slayer",
+    "assignmentRange": "3-35",
+    "isBoss": true,
+    "id": "kreearra",
+    "name": "Kree'arra",
+    "level": 1,
+    "masters": [
+      "konar",
+      "nieve",
+      "duradel"
+    ],
+    "locations": [
+      "God Wars Dungeon"
+    ],
+    "ratings": {
+      "xp": 2,
+      "gp": 5,
+      "ease": 2,
+      "boss": 5
+    },
+    "notes": "Boss Slayer assignment; also an aviansie route.",
+    "wiki": "Kree'arra",
+    "sourceTask": "Aviansies"
+  },
+  {
+    "category": "Boss",
+    "item": "DT2 completion, ranged setup, shadow realm awareness",
+    "protect": "Prayer switches and stuns",
+    "style": "Ranged",
+    "weakness": "Ranged and precise prayer",
+    "cannon": false,
+    "barrage": false,
+    "superior": false,
+    "frequency": 3,
+    "bossType": "Boss Slayer",
+    "assignmentRange": "3-35",
+    "isBoss": true,
+    "id": "leviathan",
+    "name": "The Leviathan",
+    "level": 1,
+    "masters": [
+      "konar",
+      "nieve",
+      "duradel"
+    ],
+    "locations": [
+      "The Scar"
+    ],
+    "ratings": {
+      "xp": 2,
+      "gp": 5,
+      "ease": 2,
+      "boss": 5
+    },
+    "notes": "Boss Slayer assignment after Desert Treasure II.",
+    "wiki": "The_Leviathan",
+    "sourceTask": "Boss Slayer"
+  },
+  {
+    "category": "Boss",
+    "item": "Secrets of the North, ranged/magic swaps, stamina",
+    "protect": "Prayer switches by attack style",
+    "style": "Ranged and magic",
+    "weakness": "Switching and movement",
+    "cannon": false,
+    "barrage": false,
+    "superior": false,
+    "frequency": 3,
+    "bossType": "Boss Slayer",
+    "assignmentRange": "3-35",
+    "isBoss": true,
+    "id": "phantom-muspah",
+    "name": "Phantom Muspah",
+    "level": 1,
+    "masters": [
+      "konar",
+      "nieve",
+      "duradel"
+    ],
+    "locations": [
+      "Ghorrock Dungeon"
+    ],
+    "ratings": {
+      "xp": 2,
+      "gp": 5,
+      "ease": 3,
+      "boss": 5
+    },
+    "notes": "Boss Slayer assignment after Secrets of the North.",
+    "wiki": "Phantom_Muspah",
+    "sourceTask": "Boss Slayer"
+  },
+  {
+    "category": "Boss",
+    "item": "Slash weapon or Aranea boots route, crush weapon",
+    "protect": "Protect from Melee, handle ranged minions",
+    "style": "Crush melee",
+    "weakness": "Crush",
+    "cannon": false,
+    "barrage": false,
+    "superior": false,
+    "frequency": 3,
+    "bossType": "Boss Slayer",
+    "assignmentRange": "3-35",
+    "isBoss": true,
+    "id": "sarachnis",
+    "name": "Sarachnis",
+    "level": 1,
+    "masters": [
+      "konar",
+      "nieve",
+      "duradel"
+    ],
+    "locations": [
+      "Forthos Dungeon"
+    ],
+    "ratings": {
+      "xp": 2,
+      "gp": 3,
+      "ease": 4,
+      "boss": 3
+    },
+    "notes": "Boss Slayer assignment; also a spider task alternative.",
+    "wiki": "Sarachnis",
+    "sourceTask": "Spiders"
+  },
+  {
+    "category": "Boss - Wilderness",
+    "item": "Wilderness risk kit, freezes, antipoison",
+    "protect": "Protect from Melee",
+    "style": "Magic with freezes",
+    "weakness": "Freezes and Wilderness awareness",
+    "cannon": false,
+    "barrage": false,
+    "superior": false,
+    "frequency": 3,
+    "bossType": "Boss Slayer",
+    "assignmentRange": "3-35",
+    "isBoss": true,
+    "id": "scorpia",
+    "name": "Scorpia",
+    "level": 1,
+    "masters": [
+      "konar",
+      "nieve",
+      "duradel",
+      "krystilia"
+    ],
+    "locations": [
+      "Scorpion Pit"
+    ],
+    "wilderness": true,
+    "ratings": {
+      "xp": 1,
+      "gp": 3,
+      "ease": 2,
+      "boss": 3
+    },
+    "notes": "Boss Slayer assignment; also a scorpion task alternative.",
+    "wiki": "Scorpia",
+    "sourceTask": "Scorpions"
+  },
+  {
+    "category": "Boss",
+    "item": "Troubled Tortugans completion, shield-aware setup",
+    "protect": "Protect from Melee",
+    "style": "Melee",
+    "weakness": "Mechanics from Tortugan content",
+    "cannon": false,
+    "barrage": false,
+    "superior": false,
+    "frequency": 3,
+    "bossType": "Boss Slayer",
+    "assignmentRange": "3-35",
+    "isBoss": true,
+    "id": "shellbane-gryphon",
+    "name": "Shellbane Gryphon",
+    "level": 51,
+    "masters": [
+      "konar",
+      "nieve",
+      "duradel"
+    ],
+    "locations": [
+      "Shellbane Gryphon Cave"
+    ],
+    "ratings": {
+      "xp": 2,
+      "gp": 2,
+      "ease": 3,
+      "boss": 3
+    },
+    "notes": "Boss Slayer assignment after Troubled Tortugans.",
+    "wiki": "Shellbane_gryphon",
+    "sourceTask": "Gryphons"
+  },
+  {
+    "category": "Boss",
+    "item": "Facemask or slayer helmet, ranged or magic setup",
+    "protect": "Protect from Ranged or Magic method dependent",
+    "style": "Ranged or magic",
+    "weakness": "High DPS and movement",
+    "cannon": false,
+    "barrage": false,
+    "superior": false,
+    "frequency": 3,
+    "bossType": "Boss Slayer",
+    "assignmentRange": "3-35",
+    "isBoss": true,
+    "id": "thermonuclear-smoke-devil",
+    "name": "Thermonuclear smoke devil",
+    "level": 93,
+    "masters": [
+      "konar",
+      "nieve",
+      "duradel"
+    ],
+    "locations": [
+      "Smoke Devil Dungeon"
+    ],
+    "ratings": {
+      "xp": 3,
+      "gp": 4,
+      "ease": 3,
+      "boss": 5
+    },
+    "notes": "Boss Slayer assignment; also a smoke devil task route.",
+    "wiki": "Thermonuclear_smoke_devil",
+    "sourceTask": "Smoke devils"
+  },
+  {
+    "category": "Boss",
+    "item": "DT2 completion, slash gear, axe/dart awareness",
+    "protect": "Protect from Melee with reaction mechanics",
+    "style": "Melee",
+    "weakness": "Slash and movement",
+    "cannon": false,
+    "barrage": false,
+    "superior": false,
+    "frequency": 3,
+    "bossType": "Boss Slayer",
+    "assignmentRange": "3-35",
+    "isBoss": true,
+    "id": "vardorvis",
+    "name": "Vardorvis",
+    "level": 1,
+    "masters": [
+      "konar",
+      "nieve",
+      "duradel"
+    ],
+    "locations": [
+      "The Stranglewood"
+    ],
+    "ratings": {
+      "xp": 2,
+      "gp": 5,
+      "ease": 2,
+      "boss": 5
+    },
+    "notes": "Boss Slayer assignment after Desert Treasure II.",
+    "wiki": "Vardorvis",
+    "sourceTask": "Boss Slayer"
+  },
+  {
+    "category": "Boss - Wilderness",
+    "item": "Wilderness risk kit, crush weapon, web cutters optional",
+    "protect": "Protect from Magic/Ranged as mechanics demand",
+    "style": "Crush melee or ranged",
+    "weakness": "Crush and web movement",
+    "cannon": false,
+    "barrage": false,
+    "superior": false,
+    "frequency": 3,
+    "bossType": "Boss Slayer",
+    "assignmentRange": "3-35",
+    "isBoss": true,
+    "id": "venenatis-spindel",
+    "name": "Venenatis / Spindel",
+    "level": 1,
+    "masters": [
+      "konar",
+      "nieve",
+      "duradel",
+      "krystilia"
+    ],
+    "locations": [
+      "Silk Chasm",
+      "Web Chasm"
+    ],
+    "wilderness": true,
+    "ratings": {
+      "xp": 2,
+      "gp": 5,
+      "ease": 2,
+      "boss": 5
+    },
+    "notes": "Boss Slayer assignment; Spindel can be killed instead.",
+    "wiki": "Venenatis",
+    "sourceTask": "Spiders"
+  },
+  {
+    "category": "Boss - Wilderness",
+    "item": "Wilderness risk kit, crush weapon, salve amulet",
+    "protect": "Protect from Melee with lightning movement",
+    "style": "Crush melee",
+    "weakness": "Crush and salve undead bonus",
+    "cannon": false,
+    "barrage": false,
+    "superior": false,
+    "frequency": 3,
+    "bossType": "Boss Slayer",
+    "assignmentRange": "3-35",
+    "isBoss": true,
+    "id": "vetion-calvarion",
+    "name": "Vet'ion / Calvar'ion",
+    "level": 1,
+    "masters": [
+      "konar",
+      "nieve",
+      "duradel",
+      "krystilia"
+    ],
+    "locations": [
+      "Vet'ion's Rest",
+      "Skeletal Tomb"
+    ],
+    "wilderness": true,
+    "ratings": {
+      "xp": 2,
+      "gp": 5,
+      "ease": 2,
+      "boss": 5
+    },
+    "notes": "Boss Slayer assignment; Calvar'ion can be killed instead.",
+    "wiki": "Vet'ion",
+    "sourceTask": "Skeletons"
+  },
+  {
+    "category": "Boss",
+    "item": "Dragon Slayer II, antifire, dragonfire shield or ward, crumble undead",
+    "protect": "Protect from Missiles or Magic by method",
+    "style": "Ranged or melee",
+    "weakness": "Dragonbane weapons",
+    "cannon": false,
+    "barrage": false,
+    "superior": false,
+    "frequency": 3,
+    "bossType": "Boss Slayer",
+    "assignmentRange": "3-35",
+    "isBoss": true,
+    "id": "vorkath",
+    "name": "Vorkath",
+    "level": 18,
+    "masters": [
+      "konar",
+      "nieve",
+      "duradel"
+    ],
+    "locations": [
+      "Ungael"
+    ],
+    "ratings": {
+      "xp": 3,
+      "gp": 5,
+      "ease": 3,
+      "boss": 5
+    },
+    "notes": "Boss Slayer assignment; also a blue dragon task route.",
+    "wiki": "Vorkath",
+    "sourceTask": "Blue dragons"
+  },
+  {
+    "category": "Boss",
+    "item": "DT2 completion, magic setup, sanity/special awareness",
+    "protect": "Prayer switches and shadow realm mechanics",
+    "style": "Magic",
+    "weakness": "Magic and timing",
+    "cannon": false,
+    "barrage": false,
+    "superior": false,
+    "frequency": 3,
+    "bossType": "Boss Slayer",
+    "assignmentRange": "3-35",
+    "isBoss": true,
+    "id": "whisperer",
+    "name": "The Whisperer",
+    "level": 1,
+    "masters": [
+      "konar",
+      "nieve",
+      "duradel"
+    ],
+    "locations": [
+      "Lassar Undercity"
+    ],
+    "ratings": {
+      "xp": 2,
+      "gp": 5,
+      "ease": 2,
+      "boss": 5
+    },
+    "notes": "Boss Slayer assignment after Desert Treasure II.",
+    "wiki": "The_Whisperer",
+    "sourceTask": "Boss Slayer"
+  },
+  {
+    "category": "Boss",
+    "item": "Regicide, antivenom, magic/ranged swaps",
+    "protect": "Prayer and movement by rotation",
+    "style": "Magic and ranged",
+    "weakness": "Rotation knowledge",
+    "cannon": false,
+    "barrage": false,
+    "superior": false,
+    "frequency": 3,
+    "bossType": "Boss Slayer",
+    "assignmentRange": "3-35",
+    "isBoss": true,
+    "id": "zulrah",
+    "name": "Zulrah",
+    "level": 1,
+    "masters": [
+      "konar",
+      "nieve",
+      "duradel"
+    ],
+    "locations": [
+      "Poison Waste"
+    ],
+    "ratings": {
+      "xp": 2,
+      "gp": 5,
+      "ease": 3,
+      "boss": 5
+    },
+    "notes": "Boss Slayer assignment after Regicide.",
+    "wiki": "Zulrah",
+    "sourceTask": "Boss Slayer"
+  },
+  {
+    "category": "Boss",
+    "item": "Bone weapon if available, food, prayer",
+    "protect": "Protect from Melee with ranged/magic dodges",
+    "style": "Melee, ranged, or magic",
+    "weakness": "Ratbane weapons",
+    "cannon": false,
+    "barrage": false,
+    "superior": false,
+    "frequency": 1,
+    "bossType": "Task alternative",
+    "assignmentRange": "3-35",
+    "isBoss": true,
+    "id": "scurrius",
+    "name": "Scurrius",
+    "level": 1,
+    "masters": [
+      "turael"
+    ],
+    "locations": [
+      "Varrock Sewers"
+    ],
+    "ratings": {
+      "xp": 4,
+      "gp": 1,
+      "ease": 4,
+      "boss": 2
+    },
+    "notes": "Not a Boss Slayer assignment; can count on rat tasks.",
+    "wiki": "Scurrius",
+    "sourceTask": "Rats"
+  },
+  {
+    "category": "Boss",
+    "item": "Dark totem, arclight/emberlight",
+    "protect": "Protect from Melee",
+    "style": "Melee",
+    "weakness": "Demonbane weapons",
+    "cannon": false,
+    "barrage": false,
+    "superior": false,
+    "frequency": 1,
+    "bossType": "Task alternative",
+    "assignmentRange": "3-35",
+    "isBoss": true,
+    "id": "skotizo",
+    "name": "Skotizo",
+    "level": 1,
+    "masters": [
+      "chaeldar",
+      "konar",
+      "nieve",
+      "duradel",
+      "krystilia"
+    ],
+    "locations": [
+      "Catacombs of Kourend"
+    ],
+    "ratings": {
+      "xp": 2,
+      "gp": 4,
+      "ease": 3,
+      "boss": 4
+    },
+    "notes": "Not a Boss Slayer assignment; can count on black or greater demon tasks.",
+    "wiki": "Skotizo",
+    "sourceTask": "Black demons / Greater demons"
+  },
+  {
+    "category": "Boss",
+    "item": "Giant key, crush or ranged setup",
+    "protect": "Protect from Melee",
+    "style": "Melee or ranged",
+    "weakness": "Ranged and movement",
+    "cannon": false,
+    "barrage": false,
+    "superior": false,
+    "frequency": 1,
+    "bossType": "Task alternative",
+    "assignmentRange": "3-35",
+    "isBoss": true,
+    "id": "obor",
+    "name": "Obor",
+    "level": 1,
+    "masters": [
+      "mazchna",
+      "vannaka",
+      "krystilia"
+    ],
+    "locations": [
+      "Edgeville Dungeon"
+    ],
+    "ratings": {
+      "xp": 1,
+      "gp": 2,
+      "ease": 3,
+      "boss": 2
+    },
+    "notes": "Not a Boss Slayer assignment; can count on hill giant tasks.",
+    "wiki": "Obor",
+    "sourceTask": "Hill giants"
+  },
+  {
+    "category": "Boss",
+    "item": "Mossy key, axe or secateurs for growthlings",
+    "protect": "Protect from Magic or Melee by method",
+    "style": "Melee or ranged",
+    "weakness": "Growthling control",
+    "cannon": false,
+    "barrage": false,
+    "superior": false,
+    "frequency": 1,
+    "bossType": "Task alternative",
+    "assignmentRange": "3-35",
+    "isBoss": true,
+    "id": "bryophyta",
+    "name": "Bryophyta",
+    "level": 1,
+    "masters": [
+      "vannaka",
+      "krystilia"
+    ],
+    "locations": [
+      "Varrock Sewers"
+    ],
+    "ratings": {
+      "xp": 1,
+      "gp": 3,
+      "ease": 3,
+      "boss": 2
+    },
+    "notes": "Not a Boss Slayer assignment; can count on moss giant tasks.",
+    "wiki": "Bryophyta",
+    "sourceTask": "Moss giants"
+  },
+  {
+    "category": "Boss",
+    "item": "TzHaar task unlock, ranged or melee cave setup",
+    "protect": "Prayer switches by animation",
+    "style": "Ranged or melee",
+    "weakness": "Prayer timing",
+    "cannon": false,
+    "barrage": false,
+    "superior": false,
+    "frequency": 1,
+    "bossType": "Task alternative",
+    "assignmentRange": "3-35",
+    "isBoss": true,
+    "id": "tztok-jad",
+    "name": "TzTok-Jad",
+    "level": 1,
+    "masters": [
+      "chaeldar",
+      "nieve",
+      "duradel"
+    ],
+    "locations": [
+      "TzHaar Fight Cave"
+    ],
+    "ratings": {
+      "xp": 5,
+      "gp": 2,
+      "ease": 2,
+      "boss": 5
+    },
+    "notes": "Counts through a TzHaar task when offered as a Jad task.",
+    "wiki": "TzTok-Jad",
+    "sourceTask": "TzHaar"
+  },
+  {
+    "category": "Boss",
+    "item": "TzHaar task unlock, Inferno supplies",
+    "protect": "Prayer and shield movement by wave",
+    "style": "Ranged with mage/melee control",
+    "weakness": "Wave solving and timing",
+    "cannon": false,
+    "barrage": false,
+    "superior": false,
+    "frequency": 1,
+    "bossType": "Task alternative",
+    "assignmentRange": "3-35",
+    "isBoss": true,
+    "id": "tzkal-zuk",
+    "name": "TzKal-Zuk",
+    "level": 1,
+    "masters": [
+      "chaeldar",
+      "nieve",
+      "duradel"
+    ],
+    "locations": [
+      "Inferno"
+    ],
+    "ratings": {
+      "xp": 5,
+      "gp": 2,
+      "ease": 1,
+      "boss": 5
+    },
+    "notes": "Counts through a TzHaar task when offered as a Zuk task.",
+    "wiki": "TzKal-Zuk",
+    "sourceTask": "TzHaar"
+  },
+  {
+    "category": "Boss",
+    "item": "Lesser nagua task gear, crush or ranged setup",
+    "protect": "Protect from Magic or mechanic-specific swaps",
+    "style": "Melee or ranged",
+    "weakness": "Spectral mechanics",
+    "cannon": false,
+    "barrage": false,
+    "superior": false,
+    "frequency": 1,
+    "bossType": "Task alternative",
+    "assignmentRange": "3-35",
+    "isBoss": true,
+    "id": "amoxliatl",
+    "name": "Amoxliatl",
+    "level": 48,
+    "masters": [
+      "chaeldar",
+      "konar"
+    ],
+    "locations": [
+      "Neypotzli"
+    ],
+    "ratings": {
+      "xp": 2,
+      "gp": 3,
+      "ease": 3,
+      "boss": 3
+    },
+    "notes": "Not a Boss Slayer assignment; can count on lesser nagua tasks.",
+    "wiki": "Amoxliatl",
+    "sourceTask": "Lesser Nagua"
+  },
+  {
+    "category": "Boss",
+    "item": "Ice giant or fire giant task route, duo-ready supplies",
+    "protect": "Prayer swaps by titan",
+    "style": "Element-specific switching",
+    "weakness": "Fire and ice matchup control",
+    "cannon": false,
+    "barrage": false,
+    "superior": false,
+    "frequency": 1,
+    "bossType": "Task alternative",
+    "assignmentRange": "3-35",
+    "isBoss": true,
+    "id": "royal-titans",
+    "name": "Royal Titans",
+    "level": 1,
+    "masters": [
+      "krystilia",
+      "vannaka",
+      "chaeldar",
+      "konar",
+      "nieve",
+      "duradel"
+    ],
+    "locations": [
+      "Royal Titans arena"
+    ],
+    "ratings": {
+      "xp": 3,
+      "gp": 4,
+      "ease": 2,
+      "boss": 5
+    },
+    "notes": "Not a Boss Slayer assignment; Eldric can count for ice giants and Branda for fire giants.",
+    "wiki": "Royal_Titans",
+    "sourceTask": "Ice giants / Fire giants"
+  }
+]
